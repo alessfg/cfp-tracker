@@ -1,99 +1,6 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "cfps": [
-    {
-      "id": "devfest-pune-2026",
-      "name": "Devfest Pune 2026",
-      "cfpUrl": "https://sessionize.com/devfest-pune-2026/",
-      "cfpClosingDate": "2026-11-29",
-      "eventStartDate": "2026-12-13",
-      "eventEndDate": "2026-12-13",
-      "eventUrl": "https://devfest.gdgpune.in/",
-      "location": "Pune, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "embedded-testing-2027",
-      "name": "Embedded Testing 2027",
-      "cfpUrl": "https://pretalx.com/embedded-testing-27/cfp",
-      "cfpClosingDate": "2026-11-29",
-      "eventStartDate": "2027-02-23",
-      "eventEndDate": "2027-02-24",
-      "eventUrl": "https://embedded-testing.de/",
-      "location": "Munich, Germany",
-      "region": "Europe",
-      "categories": [
-        "Software Engineering"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "hack-conference-2027",
-      "name": "HACK Conference 2027",
-      "cfpUrl": "https://sessionize.com/dothack2027_call-for-papers/",
-      "cfpClosingDate": "2026-11-29",
-      "eventStartDate": "2027-03-31",
-      "eventEndDate": "2027-03-31",
-      "eventUrl": "https://dothack.io/",
-      "location": "Seoul, South Korea",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "infra-friday-2027",
-      "name": "Infra Friday 2027",
-      "cfpUrl": "https://sessionize.com/infrafriday2027pn/",
-      "cfpClosingDate": "2026-11-29",
-      "eventStartDate": "2027-02-26",
-      "eventEndDate": "2027-02-26",
-      "eventUrl": "https://infrafriday2027pn.1nn0va.it/",
-      "location": "Pordenone, Italy",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "net-conf-2026-my-agents-latam-lima",
       "name": ".NET Conf 2026 - My Agents LATAM / Lima",
@@ -798,31 +705,6 @@
       ]
     },
     {
-      "id": "dxday-ai-edition-2027",
-      "name": "dxday AI Edition 2027",
-      "cfpUrl": "https://sessionize.com/dxday-2027-AI-edition/",
-      "cfpClosingDate": "2026-11-30",
-      "eventStartDate": "2027-04-12",
-      "eventEndDate": "2027-04-12",
-      "eventUrl": "https://dxday.it/",
-      "location": "Bologna, Italy",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Software Engineering"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "experts-live-uk-2027",
       "name": "Experts Live UK 2027",
       "cfpUrl": "https://sessionize.com/experts-live-uk-2027-in-london/",
@@ -983,29 +865,6 @@
       },
       "sources": [
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "mysql-belgian-days-2027",
-      "name": "MySQL Belgian Days 2027",
-      "cfpUrl": "https://sessionize.com/mysql-belgian-days-2027/",
-      "cfpClosingDate": "2026-11-30",
-      "eventStartDate": "2027-01-28",
-      "eventEndDate": "2027-01-29",
-      "eventUrl": "https://sessionize.com/mysql-belgian-days-2027/",
-      "location": "Brussels, Belgium",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
         "opentechcfps"
       ]
     },
@@ -1984,6 +1843,30 @@
       ]
     },
     {
+      "id": "devfest-pune-2026",
+      "name": "Devfest Pune 2026",
+      "cfpUrl": "https://sessionize.com/devfest-pune-2026/",
+      "cfpClosingDate": "2026-12-05",
+      "eventStartDate": "2026-12-13",
+      "eventEndDate": "2026-12-13",
+      "eventUrl": "https://devfest.gdgpune.in/",
+      "location": "Pune, India",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "Google Developer Groups",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "first-ever-student-community-day-rajkot-2026-2026-12-05",
       "name": "First Ever Student Community Day Rajkot, 2026",
       "cfpUrl": "https://sessionize.com/first-ever-community-day-rajkot/",
@@ -2042,6 +1925,29 @@
       "categories": [
         "Cloud Native & DevOps",
         "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "mysql-belgian-days-2027",
+      "name": "MySQL Belgian Days 2027",
+      "cfpUrl": "https://sessionize.com/mysql-belgian-days-2027/",
+      "cfpClosingDate": "2026-12-05",
+      "eventStartDate": "2027-01-28",
+      "eventEndDate": "2027-01-29",
+      "eventUrl": "https://sessionize.com/mysql-belgian-days-2027/",
+      "location": "Brussels, Belgium",
+      "region": "Europe",
+      "categories": [
+        "Data & Databases"
       ],
       "organizer": {
         "name": "",
@@ -2675,6 +2581,28 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "devfest-morocco-26",
+      "name": "DevFest Morocco 26",
+      "cfpUrl": "https://app.advocu.com/events/6b0c1a94a932feae342378eb",
+      "cfpClosingDate": "2026-12-12",
+      "eventStartDate": "2026-12-19",
+      "eventEndDate": "2026-12-19",
+      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-marrakesh-presents-devfest-morocco-26/",
+      "location": "Benguerir, Morocco",
+      "region": "Middle East & Africa",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "Google Developer Groups",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -5496,6 +5424,28 @@
       ]
     },
     {
+      "id": "expo-gamers-2027",
+      "name": "Expo Gamers 2027",
+      "cfpUrl": "https://sessionize.com/expo-gamers-2027/",
+      "cfpClosingDate": "2027-01-09",
+      "eventStartDate": "2027-04-09",
+      "eventEndDate": "2027-04-10",
+      "eventUrl": "https://www.expogamers.com/",
+      "location": "Opatija, Croatia",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "flutter-community-ai-circle-live-stream",
       "name": "Flutter Community AI Circle Live Stream 💙🐦",
       "cfpUrl": "https://sessionize.com/fcaic/",
@@ -5519,9 +5469,9 @@
       ]
     },
     {
-      "id": "agile-france-2027-transformons-dans-un-monde-incertain",
-      "name": "Agile France 2027 : Transformons dans un monde incertain",
-      "cfpUrl": "https://sessionize.com/agile-france-2027",
+      "id": "agile-france-2027",
+      "name": "Agile France 2027",
+      "cfpUrl": "https://sessionize.com/agile-france-2027/",
       "cfpClosingDate": "2027-01-10",
       "eventStartDate": "2027-03-18",
       "eventEndDate": "2027-03-19",
@@ -5537,6 +5487,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -5584,6 +5535,31 @@
         "parents": []
       },
       "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "dxday-ai-edition-2027",
+      "name": "dxday AI Edition 2027",
+      "cfpUrl": "https://sessionize.com/dxday-2027-AI-edition/",
+      "cfpClosingDate": "2027-01-10",
+      "eventStartDate": "2027-04-12",
+      "eventEndDate": "2027-04-12",
+      "eventUrl": "https://dxday.it/",
+      "location": "Bologna, Italy",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Software Engineering"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -6852,6 +6828,29 @@
       ]
     },
     {
+      "id": "mixit-2027",
+      "name": "MiXiT 2027",
+      "cfpUrl": "https://sessionize.com/mixit-2027/",
+      "cfpClosingDate": "2027-01-23",
+      "eventStartDate": "2027-04-22",
+      "eventEndDate": "2027-04-23",
+      "eventUrl": "https://mixitconf.org/",
+      "location": "Villeurbanne, France",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Agile & Leadership"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "nerdearla-chile-2027",
       "name": "Nerdearla Chile 2027",
       "cfpUrl": "https://sessionize.com/n27cl/",
@@ -7198,6 +7197,29 @@
       ]
     },
     {
+      "id": "azure-bootcamp-switzerland-2027",
+      "name": "Azure Bootcamp Switzerland 2027",
+      "cfpUrl": "https://sessionize.com/azure-bootcamp-switzerland-2027",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-06-10",
+      "eventEndDate": "2027-06-10",
+      "eventUrl": "https://www.azurebootcamp.ch/",
+      "location": "Bern, Switzerland",
+      "region": "Europe",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "bsides-groningen-2027",
       "name": "BSides Groningen 2027",
       "cfpUrl": "https://sessionize.com/bsides-groningen-2027/",
@@ -7403,6 +7425,28 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "global-azure-portugal-2027",
+      "name": "Global Azure Portugal 2027",
+      "cfpUrl": "https://sessionize.com/global-azure-portugal-2027/",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-04-10",
+      "eventEndDate": "2027-04-10",
+      "eventUrl": "https://globalazure.pt/",
+      "location": "Lisbon, Portugal",
+      "region": "Europe",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -9098,14 +9142,14 @@
       ]
     },
     {
-      "id": "offensivecon27-tokyo",
-      "name": "OffensiveCon27 - Tokyo",
-      "cfpUrl": "https://pretalx.com/offensivecon27-tokyo/cfp",
-      "cfpClosingDate": "2027-08-02",
+      "id": "offensivecon-tokyo-2027",
+      "name": "OffensiveCon Tokyo 2027",
+      "cfpUrl": "https://cfp.offensivecon.jp/",
+      "cfpClosingDate": "2027-08-01",
       "eventStartDate": "2027-10-27",
       "eventEndDate": "2027-10-28",
       "eventUrl": "https://pretalx.com/offensivecon27-tokyo/",
-      "location": "Minato, Japan",
+      "location": "Tokyo, Japan",
       "region": "Asia-Pacific",
       "categories": [
         "Security"
