@@ -1,134 +1,13 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "cfps": [
-    {
-      "id": "code-compliance-2027",
-      "name": "Code & Compliance 2027",
-      "cfpUrl": "https://sessionize.com/codeandcompliance_jan2027/",
-      "cfpClosingDate": "2026-12-07",
-      "eventStartDate": "2027-01-28",
-      "eventEndDate": "2027-01-28",
-      "eventUrl": "https://codeandcompliance.orcwg.org/",
-      "location": "Brussels, Belgium",
-      "region": "Europe",
-      "categories": [
-        "Security",
-        "Open Source & Linux"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "devfest-2026",
-      "name": "Devfest 2026",
-      "cfpUrl": "https://app.advocu.com/events/6a9bb96542672a2cc8ee3dcb",
-      "cfpClosingDate": "2026-12-07",
-      "eventStartDate": "2026-12-19",
-      "eventEndDate": "2026-12-19",
-      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-osogbo-presents-devfest-2026-building-safe-secure-amp-scalable-solutions-with-ai-and-cloud-for-local-impact/",
-      "location": "Osogbo, Nigeria",
-      "region": "Middle East & Africa",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps",
-        "Security",
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "devopscon-mlcon-ai-engineering-summit-2027",
-      "name": "DevOpsCon & MLCon/AI Engineering Summit 2027",
-      "cfpUrl": "https://sessionize.com/devopscon-mlcon-ai-engineering-summit-2027/",
-      "cfpClosingDate": "2026-12-07",
-      "eventStartDate": "2027-04-19",
-      "eventEndDate": "2027-04-23",
-      "eventUrl": "",
-      "location": "Netherlands",
-      "region": "Europe",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "singapore-power-bi-fabric-user-group",
-      "name": "Singapore Power BI & Fabric User Group",
-      "cfpUrl": "https://sessionize.com/singapore-power-bi/",
-      "cfpClosingDate": "2026-12-07",
-      "eventStartDate": "2026-12-31",
-      "eventEndDate": "2026-12-31",
-      "eventUrl": "https://www.meetup.com/singapore-power-bi-fabric-user-group/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups",
-        "Data & Databases",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "agentic-cloudverse-aaif-kolkata-x-cloud-native-kolkata",
-      "name": "Agentic CloudVerse - AAIF Kolkata x Cloud Native Kolkata",
-      "cfpUrl": "https://sessionize.com/agentic-cloudverse/",
-      "cfpClosingDate": "2026-12-08",
-      "eventStartDate": "2026-12-12",
-      "eventEndDate": "2026-12-12",
-      "eventUrl": "",
-      "location": "Kolkata, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "Agentic AI Foundation",
-        "type": "foundation",
-        "parents": [
-          "Linux Foundation"
-        ]
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
     {
       "id": "aws-student-community-day-mumbai-2027",
       "name": "AWS Student Community Day Mumbai 2027",
       "cfpUrl": "https://sessionize.com/aws-student-community-day-mumbai-2027/",
       "cfpClosingDate": "2026-12-08",
-      "eventStartDate": "2027-01-30",
-      "eventEndDate": "2027-01-30",
+      "eventStartDate": "2027-02-06",
+      "eventEndDate": "2027-02-06",
       "eventUrl": "",
       "location": "Mumbai, India",
       "region": "Asia-Pacific",
@@ -164,6 +43,29 @@
         "parents": []
       },
       "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "devfest-santa-b-rbara-2026",
+      "name": "DevFest Santa Bárbara 2026",
+      "cfpUrl": "https://sessionize.com/devfest-santa-barbara-2026",
+      "cfpClosingDate": "2026-12-08",
+      "eventStartDate": "2026-12-13",
+      "eventEndDate": "2026-12-13",
+      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-santa-barbara-presents-devfest-santa-barbara-2026",
+      "location": "Villanueva, Honduras",
+      "region": "Latin America",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "Google Developer Groups",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -466,31 +368,6 @@
       },
       "sources": [
         "developers.events"
-      ]
-    },
-    {
-      "id": "ape-2026",
-      "name": "APE 2026",
-      "cfpUrl": "https://sessionize.com/ape-2026",
-      "cfpClosingDate": "2026-12-12",
-      "eventStartDate": "2026-12-07",
-      "eventEndDate": "2026-12-11",
-      "eventUrl": "https://ai-ape.nl/",
-      "location": "Apenheul, Netherlands",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Software Engineering"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
       ]
     },
     {
@@ -1250,11 +1127,11 @@
     {
       "id": "first-ever-student-community-day-rajkot-2026",
       "name": "First Ever Student Community Day Rajkot, 2026",
-      "cfpUrl": "https://sessionize.com/first-ever-community-day-rajkot/",
+      "cfpUrl": "https://sessionize.com/first-ever-community-day-rajkot",
       "cfpClosingDate": "2026-12-18",
       "eventStartDate": "2026-12-19",
       "eventEndDate": "2026-12-19",
-      "eventUrl": "http://www.awsscdrajkot.in/",
+      "eventUrl": "https://awsscdrajkot.in/",
       "location": "Rājkot, India",
       "region": "Asia-Pacific",
       "categories": [
@@ -1267,6 +1144,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -1827,6 +1705,28 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "data-analytics-days-malaga-2027",
+      "name": "Data Analytics Days Malaga 2027",
+      "cfpUrl": "https://sessionize.com/DataAnalyticsDays/",
+      "cfpClosingDate": "2026-12-28",
+      "eventStartDate": "2027-02-05",
+      "eventEndDate": "2027-02-06",
+      "eventUrl": "",
+      "location": "Málaga, Spain",
+      "region": "Europe",
+      "categories": [
+        "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -3323,7 +3223,7 @@
     {
       "id": "opensearchcon-europe",
       "name": "OpenSearchCon Europe",
-      "cfpUrl": "https://sessionize.com/opensearchcon-europe-2027/",
+      "cfpUrl": "https://events.linuxfoundation.org/opensearchcon-europe/program/cfp/",
       "cfpClosingDate": "2027-01-04",
       "eventStartDate": "2027-04-07",
       "eventEndDate": "2027-04-08",
@@ -3343,6 +3243,30 @@
         "linuxfoundation",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "openshellcon-europe",
+      "name": "OpenShellCon Europe",
+      "cfpUrl": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/#call-for-proposals",
+      "cfpClosingDate": "2027-01-04",
+      "eventStartDate": "2027-03-15",
+      "eventEndDate": "2027-03-15",
+      "eventUrl": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/",
+      "location": "Barcelona, Spain",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "CNCF",
+        "type": "foundation",
+        "parents": [
+          "Linux Foundation"
+        ]
+      },
+      "sources": [
+        "linuxfoundation"
       ]
     },
     {
@@ -3465,7 +3389,7 @@
     {
       "id": "bsides-monterrey-2027",
       "name": "BSides Monterrey 2027",
-      "cfpUrl": "https://sessionize.com/bsidesmty-2027/",
+      "cfpUrl": "https://sessionize.com/bsidesmty-2027",
       "cfpClosingDate": "2027-01-08",
       "eventStartDate": "2027-02-27",
       "eventEndDate": "2027-02-27",
@@ -3481,6 +3405,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -4727,12 +4652,12 @@
     {
       "id": "rubyconf-2027",
       "name": "RubyConf 2027",
-      "cfpUrl": "https://sessionize.com/rubyconf-2027/",
+      "cfpUrl": "https://sessionize.com/rubyconf-2027",
       "cfpClosingDate": "2027-01-15",
       "eventStartDate": "2027-05-24",
       "eventEndDate": "2027-05-26",
-      "eventUrl": "http://rubyconf.org/",
-      "location": "Portland, OR, USA",
+      "eventUrl": "https://rubyconf.org/",
+      "location": "Portland, Oregon, United States",
       "region": "North America",
       "categories": [
         "Programming Languages"
@@ -4743,6 +4668,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -4890,7 +4816,7 @@
     {
       "id": "ddd-north-2027",
       "name": "DDD North 2027",
-      "cfpUrl": "https://sessionize.com/ddd-north-2026-copy/",
+      "cfpUrl": "https://sessionize.com/ddd-north-2026-copy",
       "cfpClosingDate": "2027-01-17",
       "eventStartDate": "2027-02-27",
       "eventEndDate": "2027-02-27",
@@ -4906,6 +4832,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -5314,6 +5241,30 @@
       ]
     },
     {
+      "id": "global-power-platform-agent-bootcamp-madrid-2027",
+      "name": "Global Power Platform & Agent Bootcamp Madrid 2027",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-madrid-2027",
+      "cfpClosingDate": "2027-01-20",
+      "eventStartDate": "2027-02-20",
+      "eventEndDate": "2027-02-20",
+      "eventUrl": "https://www.meetup.com/es-es/power-platform-madrid",
+      "location": "Madrid, Spain",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "homebrew-con-2027",
       "name": "Homebrew Con 2027",
       "cfpUrl": "https://sessionize.com/aha-homebrew-con-2027/",
@@ -5595,7 +5546,7 @@
       "cfpClosingDate": "2027-01-23",
       "eventStartDate": "2027-04-22",
       "eventEndDate": "2027-04-23",
-      "eventUrl": "https://mixitconf.org/en",
+      "eventUrl": "https://mixitconf.org/",
       "location": "Villeurbanne, France",
       "region": "Europe",
       "categories": [
@@ -5608,6 +5559,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -5672,7 +5624,7 @@
       "location": "Paris, France",
       "region": "Europe",
       "categories": [
-        "Other"
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "",
@@ -6073,6 +6025,7 @@
       "region": "Virtual",
       "categories": [
         "AI & ML",
+        "Cloud Native & DevOps",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -6097,7 +6050,6 @@
       "location": "Medellín, Colombia",
       "region": "Latin America",
       "categories": [
-        "AI & ML",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -6380,6 +6332,7 @@
       "location": "Lisbon, Portugal",
       "region": "Europe",
       "categories": [
+        "Cloud Native & DevOps",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -6618,7 +6571,7 @@
       "location": "Anaheim, CA, USA",
       "region": "North America",
       "categories": [
-        "Other"
+        "General Developer"
       ],
       "organizer": {
         "name": "",
@@ -7009,8 +6962,7 @@
       "region": "Europe",
       "categories": [
         "Meetups",
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Data & Databases"
       ],
       "organizer": {
         "name": "",
@@ -7106,8 +7058,7 @@
       "location": "Copenhagen, Denmark",
       "region": "Europe",
       "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Web & Mobile"
       ],
       "organizer": {
         "name": "",
@@ -7550,8 +7501,7 @@
       "location": "Prague, Czechia",
       "region": "Europe",
       "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Security"
       ],
       "organizer": {
         "name": "",
@@ -7900,7 +7850,7 @@
       "location": "Atlanta, GA, USA",
       "region": "North America",
       "categories": [
-        "AI & ML"
+        "Web & Mobile"
       ],
       "organizer": {
         "name": "",
@@ -8111,7 +8061,7 @@
       "location": "Tokyo, Japan",
       "region": "Asia-Pacific",
       "categories": [
-        "Open Source & Linux"
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "Linux Foundation",
@@ -8432,6 +8382,28 @@
       ]
     },
     {
+      "id": "ai-native-devcon-london-2027",
+      "name": "AI Native DevCon London 2027",
+      "cfpUrl": "https://sessionize.com/ai-native-devcon-ldn-2027/",
+      "cfpClosingDate": "2027-04-30",
+      "eventStartDate": "2027-06-07",
+      "eventEndDate": "2027-06-09",
+      "eventUrl": "https://aidevcon.io/",
+      "location": "London, United Kingdom",
+      "region": "Europe",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "aws-community-summit-2027",
       "name": "AWS Community Summit 2027",
       "cfpUrl": "https://sessionize.com/aws-community-summit-manchester-20265638/",
@@ -8466,7 +8438,8 @@
       "location": "Gdynia, Poland",
       "region": "Europe",
       "categories": [
-        "Web & Mobile"
+        "Web & Mobile",
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "",
@@ -8821,28 +8794,6 @@
       },
       "sources": [
         "developers.events"
-      ]
-    },
-    {
-      "id": "data-platform-women-in-technology-virtual-group-2027",
-      "name": "Data Platform Women in Technology Virtual Group 2027",
-      "cfpUrl": "https://sessionize.com/datawit-2027/",
-      "cfpClosingDate": "2027-09-01",
-      "eventStartDate": "2027-01-12",
-      "eventEndDate": "2027-01-12",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
       ]
     },
     {
