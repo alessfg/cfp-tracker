@@ -1,51 +1,6 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "cfps": [
-    {
-      "id": "bsides-red-rocks-2027",
-      "name": "BSides Red Rocks 2027",
-      "cfpUrl": "https://sessionize.com/bsides-red-rocks-2027",
-      "cfpClosingDate": "2026-12-11",
-      "eventStartDate": "2027-03-26",
-      "eventEndDate": "2027-03-26",
-      "eventUrl": "https://www.bsidesredrocks.org/",
-      "location": "Saint George, Utah, United States",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "pytexas-2027",
-      "name": "PyTexas 2027",
-      "cfpUrl": "https://pretalx.com/pytexas-2027/cfp",
-      "cfpClosingDate": "2026-12-11",
-      "eventStartDate": "2027-04-16",
-      "eventEndDate": "2027-04-18",
-      "eventUrl": "https://www.pytexas.org/2027/",
-      "location": "Austin, TX, USA",
-      "region": "North America",
-      "categories": [
-        "Programming Languages"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
     {
       "id": "aws-community-day-karachi",
       "name": "AWS Community Day Karachi",
@@ -113,29 +68,6 @@
       },
       "sources": [
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "devfest-pune-2026",
-      "name": "Devfest Pune 2026",
-      "cfpUrl": "https://sessionize.com/devfest-pune-2026/",
-      "cfpClosingDate": "2026-12-12",
-      "eventStartDate": "2026-12-13",
-      "eventEndDate": "2026-12-13",
-      "eventUrl": "https://devfest.gdgpune.in/",
-      "location": "Pune, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
         "opentechcfps"
       ]
     },
@@ -1334,11 +1266,11 @@
     {
       "id": "piaf-2027",
       "name": "PIAF 2027",
-      "cfpUrl": "https://sessionize.com/piaf-2027/",
+      "cfpUrl": "https://sessionize.com/piaf-2027",
       "cfpClosingDate": "2026-12-21",
       "eventStartDate": "2027-03-19",
       "eventEndDate": "2027-03-19",
-      "eventUrl": "https://www.linkedin.com/company/piaf-agile/?viewAsMember=true",
+      "eventUrl": "https://www.linkedin.com/company/piaf-agile",
       "location": "Virtual",
       "region": "Virtual",
       "categories": [
@@ -1350,6 +1282,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -5348,6 +5281,30 @@
       ]
     },
     {
+      "id": "ignite-localhost-auckland",
+      "name": "Ignite //localhost - Auckland",
+      "cfpUrl": "https://sessionize.com/ignite-local-auckland",
+      "cfpClosingDate": "2027-01-22",
+      "eventStartDate": "2027-02-09",
+      "eventEndDate": "2027-02-09",
+      "eventUrl": "https://globalai.community/e/ydxzcb3c/register",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "makeit-ai-2027",
       "name": "MakeIT AI 2027",
       "cfpUrl": "https://sessionize.com/makeit-ai-jcon-2027",
@@ -5374,12 +5331,12 @@
     {
       "id": "node-an-ai-microsoft-365-event",
       "name": "Node | An AI & Microsoft 365 Event",
-      "cfpUrl": "https://sessionize.com/node-by-sharegate/",
+      "cfpUrl": "https://sessionize.com/node-by-sharegate",
       "cfpClosingDate": "2027-01-22",
       "eventStartDate": "2027-03-10",
       "eventEndDate": "2027-03-10",
       "eventUrl": "https://sharegate.com/node",
-      "location": "Nashville, TN, USA",
+      "location": "Nashville, Tennessee, United States",
       "region": "North America",
       "categories": [
         "AI & ML",
@@ -5391,6 +5348,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -5942,12 +5900,12 @@
     {
       "id": "ai-community-conference-dallas-2027",
       "name": "AI Community Conference - Dallas, 2027",
-      "cfpUrl": "https://sessionize.com/ai-community-conference-dallas-2027/",
+      "cfpUrl": "https://sessionize.com/ai-community-conference-dallas-2027",
       "cfpClosingDate": "2027-01-31",
       "eventStartDate": "2027-03-05",
       "eventEndDate": "2027-03-05",
       "eventUrl": "https://www.communitydays.org/event/2027-03-05/ai-community-conference-dallas-2027",
-      "location": "Dallas, TX, USA",
+      "location": "Dallas, Texas, United States",
       "region": "North America",
       "categories": [
         "AI & ML"
@@ -5958,6 +5916,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -7091,7 +7050,7 @@
     {
       "id": "platformcon-live-day-london-2027",
       "name": "PlatformCon Live Day London 2027",
-      "cfpUrl": "https://sessionize.com/platformcon-live-day-london-2027/",
+      "cfpUrl": "https://sessionize.com/platformcon-live-day-london-2027",
       "cfpClosingDate": "2027-02-07",
       "eventStartDate": "2027-06-22",
       "eventEndDate": "2027-06-22",
@@ -7108,18 +7067,19 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
     {
       "id": "platformcon-live-day-new-york-2027",
       "name": "PlatformCon Live Day New York 2027",
-      "cfpUrl": "https://sessionize.com/platformcon-new-york-2027/",
+      "cfpUrl": "https://sessionize.com/platformcon-new-york-2027",
       "cfpClosingDate": "2027-02-07",
       "eventStartDate": "2027-06-24",
       "eventEndDate": "2027-06-24",
       "eventUrl": "https://platformcon.com/new-york",
-      "location": "New York City, NY, USA",
+      "location": "New York City, New York, United States",
       "region": "North America",
       "categories": [
         "AI & ML",
@@ -7131,13 +7091,14 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
     {
       "id": "platformcon-virtual-2027",
       "name": "PlatformCon Virtual 2027",
-      "cfpUrl": "https://sessionize.com/platformcon-virtual-2027/",
+      "cfpUrl": "https://sessionize.com/platformcon-virtual-2027",
       "cfpClosingDate": "2027-02-07",
       "eventStartDate": "2027-06-21",
       "eventEndDate": "2027-06-25",
@@ -7154,6 +7115,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
