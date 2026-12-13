@@ -1,76 +1,6 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "cfps": [
-    {
-      "id": "aws-community-day-karachi",
-      "name": "AWS Community Day Karachi",
-      "cfpUrl": "https://sessionize.com/aws-community-day-karachi/",
-      "cfpClosingDate": "2026-12-12",
-      "eventStartDate": "2026-12-19",
-      "eventEndDate": "2026-12-19",
-      "eventUrl": "",
-      "location": "Karachi, Pakistan",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "AWS Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "aws-ug-karachi",
-      "name": "AWS UG Karachi",
-      "cfpUrl": "https://sessionize.com/aws-ug-karachi/",
-      "cfpClosingDate": "2026-12-12",
-      "eventStartDate": "2026-12-19",
-      "eventEndDate": "2026-12-19",
-      "eventUrl": "https://www.linkedin.com/company/aws-ug-karachi/",
-      "location": "",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "copilot-user-group-mexico-chat-with-your-data-in-a-day",
-      "name": "Copilot user group Mexico: Chat with your data in a day",
-      "cfpUrl": "https://sessionize.com/copilot-user-group-mexico-chat-with-you",
-      "cfpClosingDate": "2026-12-12",
-      "eventStartDate": "2026-12-19",
-      "eventEndDate": "2026-12-19",
-      "eventUrl": "https://copilotusergroups.org/groups/copilot-mexico",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups",
-        "AI & ML",
-        "Data & Databases",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "dataminds-saturday-2027",
       "name": "dataMinds Saturday 2027",
@@ -105,7 +35,8 @@
       "location": "Luxor, Egypt",
       "region": "Middle East & Africa",
       "categories": [
-        "General Developer"
+        "AI & ML",
+        "Cloud Native & DevOps"
       ],
       "organizer": {
         "name": "Google Developer Groups",
@@ -128,6 +59,28 @@
       "region": "Middle East & Africa",
       "categories": [
         "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "Google Developer Groups",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "gdg-devfest-messina-2026-special-edition",
+      "name": "GDG DevFest Messina 2026 Special Edition",
+      "cfpUrl": "https://app.advocu.com/events/6b1849d5b8ad88082c71f6d4",
+      "cfpClosingDate": "2026-12-13",
+      "eventStartDate": "2026-12-18",
+      "eventEndDate": "2026-12-25",
+      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/",
+      "location": "Messina, Italy",
+      "region": "Europe",
+      "categories": [
+        "General Developer"
       ],
       "organizer": {
         "name": "Google Developer Groups",
@@ -205,32 +158,6 @@
       },
       "sources": [
         "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "platform-engineering-ai-infrastructures-bengaluru-decemeber-2026",
-      "name": "Platform Engineering & AI Infrastructures Bengaluru Decemeber 2026",
-      "cfpUrl": "https://sessionize.com/platform-engineering1/",
-      "cfpClosingDate": "2026-12-13",
-      "eventStartDate": "2026-12-19",
-      "eventEndDate": "2026-12-19",
-      "eventUrl": "https://ocgroups.dev/cncf/group/fr753cc/event/gj9wqs3",
-      "location": "Bengaluru, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "CNCF Community",
-        "type": "community",
-        "parents": [
-          "CNCF",
-          "Linux Foundation"
-        ]
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
@@ -587,31 +514,6 @@
       },
       "sources": [
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "net-conf-2026-2026-12-16",
-      "name": ".NET Conf 2026",
-      "cfpUrl": "https://sessionize.com/dnc26/",
-      "cfpClosingDate": "2026-12-16",
-      "eventStartDate": "2026-12-26",
-      "eventEndDate": "2026-12-26",
-      "eventUrl": "https://dnc.mscprpcem.tech/",
-      "location": "Amravati, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Open Source & Linux",
-        "Programming Languages",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
         "opentechcfps"
       ]
     },
@@ -1429,6 +1331,28 @@
       ]
     },
     {
+      "id": "conf42-devops-2027",
+      "name": "Conf42 DevOps 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-devops-2027",
+      "cfpClosingDate": "2026-12-24",
+      "eventStartDate": "2027-01-21",
+      "eventEndDate": "2027-01-21",
+      "eventUrl": "https://www.conf42.com/devops2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "teams-user-group-nuremberg-teamsnue",
       "name": "Teams User Group Nuremberg (#TeamsNue)",
       "cfpUrl": "https://sessionize.com/TeamsNue/",
@@ -2114,6 +2038,28 @@
       "eventUrl": "https://www.meetup.com/microsoft-devtech-munich/",
       "location": "Virtual",
       "region": "Virtual",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "microsoft-ignite-localhost-bangkok",
+      "name": "Microsoft Ignite //localhost:Bangkok",
+      "cfpUrl": "https://sessionize.com/microsoft-ignite-localhost-bangkok-2026/",
+      "cfpClosingDate": "2026-12-31",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-23",
+      "eventUrl": "https://globalai.community/e/pbze8brc",
+      "location": "Bangkok, Thailand",
+      "region": "Asia-Pacific",
       "categories": [
         "Microsoft Ecosystem"
       ],
@@ -3040,6 +2986,28 @@
       ]
     },
     {
+      "id": "conf42-finops-2027",
+      "name": "Conf42 FinOps 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-finops-2027",
+      "cfpClosingDate": "2027-01-07",
+      "eventStartDate": "2027-02-04",
+      "eventEndDate": "2027-02-04",
+      "eventUrl": "https://www.conf42.com/finops2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "dynamicscon-2027",
       "name": "DynamicsCon 2027",
       "cfpUrl": "https://sessionize.com/dynamicscon-2027",
@@ -3904,6 +3872,28 @@
       ]
     },
     {
+      "id": "s3c-foundation-summer-conference",
+      "name": "S3C Foundation Summer Conference",
+      "cfpUrl": "https://sessionize.com/s3c-foundation-summer-conference/",
+      "cfpClosingDate": "2027-01-11",
+      "eventStartDate": "2027-08-20",
+      "eventEndDate": "2027-08-22",
+      "eventUrl": "https://www.s3cfoundation.org/summer-conference",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "university-future-festival-2027",
       "name": "University:Future Festival 2027",
       "cfpUrl": "https://sessionize.com/universityfuture-festival-2027-arts/",
@@ -4557,6 +4547,29 @@
       ]
     },
     {
+      "id": "pods-prompts",
+      "name": "Pods & Prompts",
+      "cfpUrl": "https://sessionize.com/aaifkolkata/",
+      "cfpClosingDate": "2027-01-16",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-23",
+      "eventUrl": "",
+      "location": "Kolkata, India",
+      "region": "Asia-Pacific",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "2027-ca-lmi-summer-institute",
       "name": "2027 CA LMI Summer Institute",
       "cfpUrl": "https://sessionize.com/ca-lmi-summer-institute-2027",
@@ -4995,7 +5008,8 @@
       "location": "Washington, DC, USA",
       "region": "North America",
       "categories": [
-        "Data & Databases"
+        "Data & Databases",
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "",
@@ -5165,6 +5179,50 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "cloud-native-days-france-2027",
+      "name": "Cloud Native Days France 2027",
+      "cfpUrl": "https://cloudnativedays.fr/cfp",
+      "cfpClosingDate": "2027-01-21",
+      "eventStartDate": "2027-06-03",
+      "eventEndDate": "2027-06-03",
+      "eventUrl": "https://www.cloudnativedays.fr/",
+      "location": "Paris, France",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-software-factory-2027",
+      "name": "Conf42 Software Factory 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+      "cfpClosingDate": "2027-01-21",
+      "eventStartDate": "2027-02-18",
+      "eventEndDate": "2027-02-18",
+      "eventUrl": "https://www.conf42.com/softwarefactory2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -5593,6 +5651,50 @@
       ]
     },
     {
+      "id": "sreday-warsaw-2027-q1",
+      "name": "SREday Warsaw 2027 Q1",
+      "cfpUrl": "https://cfp.ninja/e/sreday-2027-warsaw-q1",
+      "cfpClosingDate": "2027-01-27",
+      "eventStartDate": "2027-02-24",
+      "eventEndDate": "2027-02-24",
+      "eventUrl": "https://sreday.com/2027-warsaw-q1/",
+      "location": "Warsaw, Poland",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "platformday-nyc-2027-q1",
+      "name": "PLATFORMday NYC 2027 Q1",
+      "cfpUrl": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+      "cfpClosingDate": "2027-01-28",
+      "eventStartDate": "2027-02-25",
+      "eventEndDate": "2027-02-25",
+      "eventUrl": "https://platformday.com/2027-nyc-q1/",
+      "location": "New York, NY, USA",
+      "region": "North America",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "aashe-canada-forum-2027",
       "name": "AASHE Canada Forum 2027",
       "cfpUrl": "https://sessionize.com/aashe-canada-forum-2027/",
@@ -5652,7 +5754,7 @@
       "location": "Paris, France",
       "region": "Europe",
       "categories": [
-        "Other"
+        "General Developer"
       ],
       "organizer": {
         "name": "",
@@ -5776,6 +5878,28 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "sreday-nyc-2027-q1",
+      "name": "SREday NYC 2027 Q1",
+      "cfpUrl": "https://cfp.ninja/e/sreday-2027-nyc-q1",
+      "cfpClosingDate": "2027-01-29",
+      "eventStartDate": "2027-02-26",
+      "eventEndDate": "2027-02-26",
+      "eventUrl": "https://sreday.com/2027-nyc-q1/",
+      "location": "New York, NY, USA",
+      "region": "North America",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -6107,6 +6231,28 @@
         "developers.events",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "convergence",
+      "name": "Convergence",
+      "cfpUrl": "https://pretalx.com/convergence-2027/cfp",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-06-16",
+      "eventEndDate": "2027-06-18",
+      "eventUrl": "https://www.convergescience.org/",
+      "location": "Montreal, Canada",
+      "region": "North America",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -6745,6 +6891,28 @@
       ]
     },
     {
+      "id": "llmday-nyc-2027-q1",
+      "name": "LLMday NYC 2027 Q1",
+      "cfpUrl": "https://cfp.ninja/e/llmday-2027-nyc-q1",
+      "cfpClosingDate": "2027-02-02",
+      "eventStartDate": "2027-03-02",
+      "eventEndDate": "2027-03-02",
+      "eventUrl": "https://llmday.com/2027-nyc-q1/",
+      "location": "New York, NY, USA",
+      "region": "North America",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "cyber-civil-defense-summit-2027",
       "name": "Cyber Civil Defense Summit 2027",
       "cfpUrl": "https://sessionize.com/cyber-civil-defense-summit-2027",
@@ -6765,6 +6933,28 @@
       "sources": [
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-site-reliability-engineering-sre-2027",
+      "name": "Conf42 Site Reliability Engineering (SRE) 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-sre-2027",
+      "cfpClosingDate": "2027-02-04",
+      "eventStartDate": "2027-03-04",
+      "eventEndDate": "2027-03-04",
+      "eventUrl": "https://www.conf42.com/sre2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -7444,6 +7634,50 @@
         "developers.events",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-devsecops-2027",
+      "name": "Conf42 DevSecOps 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-devsecops-2027",
+      "cfpClosingDate": "2027-02-18",
+      "eventStartDate": "2027-03-18",
+      "eventEndDate": "2027-03-18",
+      "eventUrl": "https://www.conf42.com/devsecops2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "sreday-london-2027-q1",
+      "name": "SREday London 2027 Q1",
+      "cfpUrl": "https://cfp.ninja/e/sreday-2027-london-q1",
+      "cfpClosingDate": "2027-02-18",
+      "eventStartDate": "2027-03-18",
+      "eventEndDate": "2027-03-18",
+      "eventUrl": "https://sreday.com/2027-london-q1/",
+      "location": "London, UK",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -8127,6 +8361,50 @@
       ]
     },
     {
+      "id": "sreday-katowice-2027-q2",
+      "name": "SREday Katowice 2027 Q2",
+      "cfpUrl": "https://cfp.ninja/e/sreday-2027-katowice-q2",
+      "cfpClosingDate": "2027-03-09",
+      "eventStartDate": "2027-06-09",
+      "eventEndDate": "2027-06-09",
+      "eventUrl": "https://sreday.com/2027-katowice-q2/",
+      "location": "Katowice, Poland",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-infrastructure-as-code-2027",
+      "name": "Conf42 Infrastructure as Code 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-iac-2027",
+      "cfpClosingDate": "2027-03-11",
+      "eventStartDate": "2027-04-08",
+      "eventEndDate": "2027-04-08",
+      "eventUrl": "https://www.conf42.com/iac2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "azur-tech-summer-2027",
       "name": "Azur Tech Summer 2027",
       "cfpUrl": "https://conference-hall.io/azur-tech-summer-2027",
@@ -8195,6 +8473,28 @@
       ]
     },
     {
+      "id": "platformday-san-francisco-2027-q2",
+      "name": "PLATFORMday San Francisco 2027 Q2",
+      "cfpUrl": "https://cfp.ninja/e/platformday-2027-san-francisco-q2",
+      "cfpClosingDate": "2027-03-18",
+      "eventStartDate": "2027-04-15",
+      "eventEndDate": "2027-04-15",
+      "eventUrl": "https://platformday.com/2027-san-francisco-q2/",
+      "location": "San Francisco, CA, USA",
+      "region": "North America",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "dynamicscon-regional-latam-2027",
       "name": "DynamicsCon Regional: LATAM 2027",
       "cfpUrl": "https://sessionize.com/dynamicscon-regional-latam-2027/",
@@ -8214,6 +8514,28 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "sreday-san-francisco-2027-q2",
+      "name": "SREday San Francisco 2027 Q2",
+      "cfpUrl": "https://cfp.ninja/e/sreday-2027-san-francisco-q2",
+      "cfpClosingDate": "2027-03-19",
+      "eventStartDate": "2027-04-16",
+      "eventEndDate": "2027-04-16",
+      "eventUrl": "https://sreday.com/2027-san-francisco-q2/",
+      "location": "San Francisco, CA, USA",
+      "region": "North America",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -8284,6 +8606,28 @@
         "developers.events",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-tokenomics-2027",
+      "name": "Conf42 Tokenomics 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-tokenomics-2027",
+      "cfpClosingDate": "2027-03-25",
+      "eventStartDate": "2027-04-22",
+      "eventEndDate": "2027-04-22",
+      "eventUrl": "https://www.conf42.com/tokenomics2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -8548,6 +8892,50 @@
       ]
     },
     {
+      "id": "conf42-agent-dlc-2027",
+      "name": "Conf42 Agent DLC 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-agentdlc-2027",
+      "cfpClosingDate": "2027-04-15",
+      "eventStartDate": "2027-05-13",
+      "eventEndDate": "2027-05-13",
+      "eventUrl": "https://www.conf42.com/agentdlc2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "platformday-london-2027-q2",
+      "name": "PLATFORMday London 2027 Q2",
+      "cfpUrl": "https://cfp.ninja/e/platformday-2027-london-q2",
+      "cfpClosingDate": "2027-04-15",
+      "eventStartDate": "2027-05-13",
+      "eventEndDate": "2027-05-13",
+      "eventUrl": "https://platformday.com/2027-london-q2/",
+      "location": "London, UK",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "security-bsides-cdmx-2027",
       "name": "Security BSides CDMX 2027",
       "cfpUrl": "https://sessionize.com/bsidescdmx27/",
@@ -8591,6 +8979,29 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-database-devops-2027",
+      "name": "Conf42 Database DevOps 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-dbd-2027",
+      "cfpClosingDate": "2027-04-29",
+      "eventStartDate": "2027-05-27",
+      "eventEndDate": "2027-05-27",
+      "eventUrl": "https://www.conf42.com/dbd2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps",
+        "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -8747,6 +9158,50 @@
       "location": "Paris, France",
       "region": "Europe",
       "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-ai-governance-2027",
+      "name": "Conf42 AI Governance 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-aigovernance-2027",
+      "cfpClosingDate": "2027-05-13",
+      "eventStartDate": "2027-06-10",
+      "eventEndDate": "2027-06-10",
+      "eventUrl": "https://www.conf42.com/aigovernance2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "llmday-nyc-2027-q2",
+      "name": "LLMday NYC 2027 Q2",
+      "cfpUrl": "https://cfp.ninja/e/llmday-2027-nyc-q2",
+      "cfpClosingDate": "2027-05-13",
+      "eventStartDate": "2027-06-10",
+      "eventEndDate": "2027-06-10",
+      "eventUrl": "https://llmday.com/2027-nyc-q2/",
+      "location": "New York, NY, USA",
+      "region": "North America",
+      "categories": [
         "Other"
       ],
       "organizer": {
@@ -8870,6 +9325,28 @@
       },
       "sources": [
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-feature-flags-2027",
+      "name": "Conf42 Feature Flags 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-featureflags-2027",
+      "cfpClosingDate": "2027-05-27",
+      "eventStartDate": "2027-06-24",
+      "eventEndDate": "2027-06-24",
+      "eventUrl": "https://www.conf42.com/featureflags2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -9013,6 +9490,28 @@
       ]
     },
     {
+      "id": "conf42-software-supply-chain-security-2027",
+      "name": "Conf42 Software Supply Chain Security 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-supplychain-2027",
+      "cfpClosingDate": "2027-07-22",
+      "eventStartDate": "2027-08-19",
+      "eventEndDate": "2027-08-19",
+      "eventUrl": "https://www.conf42.com/supplychain2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "devopsdays-cairo-2027",
       "name": "DevOpsDays Cairo 2027",
       "cfpUrl": "https://talks.devopsdays.org/devopsdays-cairo-2027/cfp",
@@ -9046,6 +9545,72 @@
       "region": "Asia-Pacific",
       "categories": [
         "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-ai-evals-2027",
+      "name": "Conf42 AI Evals 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-aievals-2027",
+      "cfpClosingDate": "2027-08-12",
+      "eventStartDate": "2027-09-09",
+      "eventEndDate": "2027-09-09",
+      "eventUrl": "https://www.conf42.com/aievals2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-ai-agents-2027",
+      "name": "Conf42 AI Agents 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-agents-2027",
+      "cfpClosingDate": "2027-08-26",
+      "eventStartDate": "2027-09-23",
+      "eventEndDate": "2027-09-23",
+      "eventUrl": "https://www.conf42.com/agents2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-context-engineering-2027",
+      "name": "Conf42 Context Engineering 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-context-2027",
+      "cfpClosingDate": "2027-09-16",
+      "eventStartDate": "2027-10-14",
+      "eventEndDate": "2027-10-14",
+      "eventUrl": "https://www.conf42.com/context2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "General Developer"
       ],
       "organizer": {
         "name": "",
@@ -9190,6 +9755,50 @@
       ]
     },
     {
+      "id": "conf42-platform-engineering-2027",
+      "name": "Conf42 Platform Engineering 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-platform-2027",
+      "cfpClosingDate": "2027-10-21",
+      "eventStartDate": "2027-11-18",
+      "eventEndDate": "2027-11-18",
+      "eventUrl": "https://www.conf42.com/platform2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "conf42-software-delivery-2027",
+      "name": "Conf42 Software Delivery 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+      "cfpClosingDate": "2027-11-04",
+      "eventStartDate": "2027-12-02",
+      "eventEndDate": "2027-12-02",
+      "eventUrl": "https://www.conf42.com/softwaredelivery2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "arcasiles-community-talks-2027",
       "name": "Arcasiles Community Talks 2027",
       "cfpUrl": "https://sessionize.com/arcasiles-speaker-matching-program-spain/",
@@ -9210,6 +9819,28 @@
       "sources": [
         "developers.events",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "conf42-chaos-engineering-2027",
+      "name": "Conf42 Chaos Engineering 2027",
+      "cfpUrl": "https://cfp.ninja/e/conf42-chaos-2027",
+      "cfpClosingDate": "2027-11-18",
+      "eventStartDate": "2027-12-16",
+      "eventEndDate": "2027-12-16",
+      "eventUrl": "https://www.conf42.com/chaos2027",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
