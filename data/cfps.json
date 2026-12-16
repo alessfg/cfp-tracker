@@ -25,29 +25,6 @@
       ]
     },
     {
-      "id": "trends-s-o-paulo-2027",
-      "name": "Trends São Paulo 2027",
-      "cfpUrl": "https://sessionize.com/agile-trends-2027",
-      "cfpClosingDate": "2026-12-16",
-      "eventStartDate": "2027-05-04",
-      "eventEndDate": "2027-05-07",
-      "eventUrl": "https://agiletrendsbr.com/",
-      "location": "São Paulo, Brazil",
-      "region": "Latin America",
-      "categories": [
-        "Other"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "ai-fokus-2027",
       "name": "AI fokus 2027",
       "cfpUrl": "https://sessionize.com/ai-fokus-2027/",
@@ -206,6 +183,28 @@
       },
       "sources": [
         "callingallpapers"
+      ]
+    },
+    {
+      "id": "eduweb-summit-2027",
+      "name": "eduWeb Summit 2027",
+      "cfpUrl": "https://sessionize.com/eduwebsummit2027/",
+      "cfpClosingDate": "2026-12-18",
+      "eventStartDate": "2027-06-19",
+      "eventEndDate": "2027-06-22",
+      "eventUrl": "https://www.eduwebsummit.com/",
+      "location": "Charleston, SC, USA",
+      "region": "North America",
+      "categories": [
+        "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
@@ -462,6 +461,28 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "cms-conf-local-riga",
+      "name": "CMS Conf Local - Riga",
+      "cfpUrl": "https://sessionize.com/cms-conf-local-riga/",
+      "cfpClosingDate": "2026-12-20",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-23",
+      "eventUrl": "https://cmsconf.com/local/riga-1",
+      "location": "Riga, Latvia",
+      "region": "Europe",
+      "categories": [
+        "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -810,29 +831,6 @@
       },
       "sources": [
         "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "global-power-platform-bootcamp-tirana-2027",
-      "name": "Global Power Platform Bootcamp Tirana 2027",
-      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-tirana-20",
-      "cfpClosingDate": "2026-12-23",
-      "eventStartDate": "2027-02-20",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://ppug.al/e/2027-february-gppb-tirana",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -2966,6 +2964,29 @@
       ]
     },
     {
+      "id": "global-power-platform-bootcamp-tirana-2027",
+      "name": "Global Power Platform Bootcamp Tirana 2027",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-tirana-20",
+      "cfpClosingDate": "2027-01-10",
+      "eventStartDate": "2027-02-20",
+      "eventEndDate": "2027-02-20",
+      "eventUrl": "https://ppug.al/e/2027-february-gppb-tirana",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "hamburg-python-pizza",
       "name": "Hamburg Python Pizza",
       "cfpUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbHJCBNHd5xB2CRxIyCxTw/viewform",
@@ -4043,28 +4064,6 @@
       ]
     },
     {
-      "id": "cms-conf-local-riga",
-      "name": "CMS Conf Local - Riga",
-      "cfpUrl": "https://sessionize.com/cms-conf-local-riga/",
-      "cfpClosingDate": "2027-01-16",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://cmsconf.com/local/riga-1",
-      "location": "Riga, Latvia",
-      "region": "Europe",
-      "categories": [
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "collab-rewired",
       "name": "Collab Rewired",
       "cfpUrl": "https://sessionize.com/collab-rewired-26",
@@ -4091,7 +4090,7 @@
     {
       "id": "datacraft-2027",
       "name": "DataCraft 2027",
-      "cfpUrl": "https://sessionize.com/datacraft-2027/",
+      "cfpUrl": "https://sessionize.com/datacraft-2027",
       "cfpClosingDate": "2027-01-16",
       "eventStartDate": "2027-03-31",
       "eventEndDate": "2027-03-31",
@@ -4108,6 +4107,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -6459,6 +6459,28 @@
       ]
     },
     {
+      "id": "open-source-summit-embedded-open-source-summit-north-america-2027",
+      "name": "Open Source Summit + Embedded Open Source Summit North America 2027",
+      "cfpUrl": "https://sessionize.com/oss-eoss-na-2027/",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-05-17",
+      "eventEndDate": "2027-05-19",
+      "eventUrl": "https://events.linuxfoundation.org/open-source-summit-north-america/",
+      "location": "Vancouver, Canada",
+      "region": "North America",
+      "categories": [
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "Linux Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "span-cyber-security-arena-2027",
       "name": "Span Cyber Security Arena 2027",
       "cfpUrl": "https://sessionize.com/span-cyber-security-arena-2027/",
@@ -6735,9 +6757,9 @@
       ]
     },
     {
-      "id": "agenticcon-berlin-2027",
-      "name": "AgenticCon Berlin 2027",
-      "cfpUrl": "https://sessionize.com/agenticcon-berlin-2027/",
+      "id": "agenticcon-berlin-public-sector-2027",
+      "name": "AgenticCon Berlin Public Sector 2027",
+      "cfpUrl": "https://sessionize.com/agenticcon-berlin-public-sector-2027",
       "cfpClosingDate": "2027-02-07",
       "eventStartDate": "2027-06-02",
       "eventEndDate": "2027-06-02",
@@ -6753,6 +6775,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -7113,12 +7136,12 @@
     {
       "id": "cackalackycon-2027",
       "name": "cackalackycon|2027",
-      "cfpUrl": "https://sessionize.com/cackalackycon2027/",
+      "cfpUrl": "https://sessionize.com/cackalackycon2027",
       "cfpClosingDate": "2027-02-15",
       "eventStartDate": "2027-05-14",
       "eventEndDate": "2027-05-16",
-      "eventUrl": "https://www.cackalackycon.org/",
-      "location": "Durham, NC, USA",
+      "eventUrl": "https://cackalackycon.org/",
+      "location": "Durham, North Carolina, United States",
       "region": "North America",
       "categories": [
         "Security"
@@ -7129,6 +7152,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -7251,11 +7275,11 @@
     {
       "id": "kcd-helsinki-2027",
       "name": "KCD Helsinki 2027",
-      "cfpUrl": "https://sessionize.com/kcd-helsinki-2027/",
+      "cfpUrl": "https://sessionize.com/kcd-helsinki-2027",
       "cfpClosingDate": "2027-02-15",
       "eventStartDate": "2027-05-19",
       "eventEndDate": "2027-05-19",
-      "eventUrl": "https://kcdhelsinki.fi/",
+      "eventUrl": "https://community2.cncf.io/events/details/cncf-kcd-helsinki-presents-kubernetes-community-days-helsinki-2026",
       "location": "Helsinki, Finland",
       "region": "Europe",
       "categories": [
@@ -7270,6 +7294,7 @@
         ]
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -7317,6 +7342,28 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "rustconf-2027",
+      "name": "RustConf 2027",
+      "cfpUrl": "https://sessionize.com/rustconf-2027/",
+      "cfpClosingDate": "2027-02-16",
+      "eventStartDate": "2027-09-07",
+      "eventEndDate": "2027-09-10",
+      "eventUrl": "http://rustconf.com/",
+      "location": "Vancouver, Canada",
+      "region": "North America",
+      "categories": [
+        "Programming Languages"
+      ],
+      "organizer": {
+        "name": "Rust Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -7883,6 +7930,28 @@
       ]
     },
     {
+      "id": "regional-scrum-gathering-cape-town-2027",
+      "name": "Regional Scrum Gathering® Cape Town 2027",
+      "cfpUrl": "https://sessionize.com/regional-scrum-gatheringr-cape-town-2027/",
+      "cfpClosingDate": "2027-02-28",
+      "eventStartDate": "2027-08-26",
+      "eventEndDate": "2027-08-27",
+      "eventUrl": "https://sgza.co.za/",
+      "location": "Cape Town, South Africa",
+      "region": "Middle East & Africa",
+      "categories": [
+        "Agile & Leadership"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "sunny-tech-2027",
       "name": "Sunny Tech 2027",
       "cfpUrl": "https://conference-hall.io/sunny-tech-2027",
@@ -8092,7 +8161,7 @@
     {
       "id": "agntsummit-sydney",
       "name": "AGNTSummit Sydney",
-      "cfpUrl": "https://sessionize.com/agntsummit-sydney-2027",
+      "cfpUrl": "https://events.linuxfoundation.org/agntsummit-sydney/program/cfp/",
       "cfpClosingDate": "2027-03-03",
       "eventStartDate": "2027-06-16",
       "eventEndDate": "2027-06-17",
@@ -8431,6 +8500,29 @@
       "sources": [
         "linuxfoundation",
         "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "atlanta-cloud-ai-conference-2027",
+      "name": "Atlanta Cloud+AI Conference 2027",
+      "cfpUrl": "https://sessionize.com/atlanta-cloudai-conference-2027/",
+      "cfpClosingDate": "2027-03-24",
+      "eventStartDate": "2027-04-24",
+      "eventEndDate": "2027-04-24",
+      "eventUrl": "https://atlcloudconf.com/",
+      "location": "Marietta, GA, USA",
+      "region": "North America",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
