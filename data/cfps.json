@@ -1,29 +1,6 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "cfps": [
-    {
-      "id": "cloud-lunch-and-learn-weekly-sessions-26",
-      "name": "Cloud Lunch and Learn Weekly Sessions 26",
-      "cfpUrl": "https://sessionize.com/cloud-lunch-and-learn-weekly-sessions/",
-      "cfpClosingDate": "2026-12-16",
-      "eventStartDate": "2026-12-17",
-      "eventEndDate": "2026-12-17",
-      "eventUrl": "https://www.cloudlunchlearn.com/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
     {
       "id": "ai-fokus-2027",
       "name": "AI fokus 2027",
@@ -648,29 +625,6 @@
       ]
     },
     {
-      "id": "tech-camels-events-2026",
-      "name": "Tech Camels - Events 2026",
-      "cfpUrl": "https://sessionize.com/tech-camels-events-2026/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2026-12-16",
-      "eventEndDate": "2026-12-16",
-      "eventUrl": "https://gdg.community.dev/gdg-broward-county-fl/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "univention-summit-2027",
       "name": "Univention Summit 2027",
       "cfpUrl": "https://pretalx.com/univention-summit-2027/cfp",
@@ -681,7 +635,7 @@
       "location": "Bremen, Germany",
       "region": "Europe",
       "categories": [
-        "Other"
+        "Open Source & Linux"
       ],
       "organizer": {
         "name": "",
@@ -929,29 +883,6 @@
       ]
     },
     {
-      "id": "agentic-ai-engineering-summit-casablanca",
-      "name": "Agentic AI Engineering Summit - Casablanca",
-      "cfpUrl": "https://sessionize.com/ai-engineering-summit-2027",
-      "cfpClosingDate": "2026-12-27",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://cloudengineeringsummit.org/",
-      "location": "Casablanca, Morocco",
-      "region": "Middle East & Africa",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "data-analytics-days-malaga-2027",
       "name": "Data Analytics Days Malaga 2027",
       "cfpUrl": "https://sessionize.com/DataAnalyticsDays/",
@@ -970,6 +901,29 @@
         "parents": []
       },
       "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "agentic-ai-engineering-summit-casablanca",
+      "name": "Agentic AI Engineering Summit - Casablanca",
+      "cfpUrl": "https://sessionize.com/ai-engineering-summit-2027",
+      "cfpClosingDate": "2026-12-29",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-23",
+      "eventUrl": "https://cloudengineeringsummit.org/",
+      "location": "Casablanca, Morocco",
+      "region": "Middle East & Africa",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -1232,31 +1186,6 @@
       "sources": [
         "developers.events",
         "callingallpapers"
-      ]
-    },
-    {
-      "id": "cloud-native-colombia-cncf-colombia-s-chapters",
-      "name": "Cloud Native Colombia (CNCF Colombia's Chapters).",
-      "cfpUrl": "https://sessionize.com/cloud-native-colombia/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2026-12-16",
-      "eventEndDate": "2026-12-16",
-      "eventUrl": "https://community.cncf.io/cloud-native-colombia-groups",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "CNCF Community",
-        "type": "community",
-        "parents": [
-          "CNCF",
-          "Linux Foundation"
-        ]
-      },
-      "sources": [
-        "opentechcfps"
       ]
     },
     {
@@ -2126,7 +2055,8 @@
       "location": "Barcelona, Spain",
       "region": "Europe",
       "categories": [
-        "Cloud Native & DevOps"
+        "Cloud Native & DevOps",
+        "Open Source & Linux"
       ],
       "organizer": {
         "name": "",
@@ -2354,6 +2284,30 @@
       "sources": [
         "developers.events",
         "callingallpapers"
+      ]
+    },
+    {
+      "id": "x402-payload-north-america-2027",
+      "name": "x402 {payload} North America 2027",
+      "cfpUrl": "https://sessionize.com/x402-payload-north-america-2027",
+      "cfpClosingDate": "2027-01-04",
+      "eventStartDate": "2027-02-08",
+      "eventEndDate": "2027-02-09",
+      "eventUrl": "https://events.linuxfoundation.org/x402-payload-north-america",
+      "location": "San Francisco, California, United States",
+      "region": "North America",
+      "categories": [
+        "AI & ML",
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "Linux Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
       ]
     },
     {
@@ -6444,7 +6398,6 @@
       "location": "Virtual",
       "region": "Virtual",
       "categories": [
-        "Cloud Native & DevOps",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -6453,7 +6406,6 @@
         "parents": []
       },
       "sources": [
-        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -6505,6 +6457,28 @@
       ]
     },
     {
+      "id": "embedded-open-source-summit-north-america",
+      "name": "Embedded Open Source Summit North America",
+      "cfpUrl": "https://events.linuxfoundation.org/embedded-open-source-summit-north-america/program/cfp/",
+      "cfpClosingDate": "2027-02-02",
+      "eventStartDate": "2027-05-17",
+      "eventEndDate": "2027-05-19",
+      "eventUrl": "https://events.linuxfoundation.org/embedded-open-source-summit-north-america/",
+      "location": "Vancouver, Canada",
+      "region": "North America",
+      "categories": [
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "Linux Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
+        "linuxfoundation"
+      ]
+    },
+    {
       "id": "global-power-platform-bootcamp-2027-buenos-aires",
       "name": "GLOBAL POWER PLATFORM BOOTCAMP 2027 | BUENOS AIRES",
       "cfpUrl": "https://sessionize.com/power-platform-bootcamp-buenos-aires-2027",
@@ -6547,6 +6521,28 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "open-source-summit-north-america",
+      "name": "Open Source Summit North America",
+      "cfpUrl": "https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/",
+      "cfpClosingDate": "2027-02-02",
+      "eventStartDate": "2027-05-17",
+      "eventEndDate": "2027-05-19",
+      "eventUrl": "https://events.linuxfoundation.org/open-source-summit-north-america/",
+      "location": "Vancouver, Canada",
+      "region": "North America",
+      "categories": [
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "Linux Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
+        "linuxfoundation"
       ]
     },
     {
@@ -6757,9 +6753,9 @@
       ]
     },
     {
-      "id": "agenticcon-berlin-public-sector-2027",
-      "name": "AgenticCon Berlin Public Sector 2027",
-      "cfpUrl": "https://sessionize.com/agenticcon-berlin-public-sector-2027",
+      "id": "agenticcon-berlin-2027",
+      "name": "AgenticCon Berlin 2027",
+      "cfpUrl": "https://sessionize.com/agenticcon-berlin-2027",
       "cfpClosingDate": "2027-02-07",
       "eventStartDate": "2027-06-02",
       "eventEndDate": "2027-06-02",
@@ -7348,11 +7344,11 @@
     {
       "id": "rustconf-2027",
       "name": "RustConf 2027",
-      "cfpUrl": "https://sessionize.com/rustconf-2027/",
+      "cfpUrl": "https://sessionize.com/rustconf-2027",
       "cfpClosingDate": "2027-02-16",
       "eventStartDate": "2027-09-07",
       "eventEndDate": "2027-09-10",
-      "eventUrl": "http://rustconf.com/",
+      "eventUrl": "https://rustconf.com/",
       "location": "Vancouver, Canada",
       "region": "North America",
       "categories": [
@@ -7364,6 +7360,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -7932,7 +7929,7 @@
     {
       "id": "regional-scrum-gathering-cape-town-2027",
       "name": "Regional Scrum Gathering® Cape Town 2027",
-      "cfpUrl": "https://sessionize.com/regional-scrum-gatheringr-cape-town-2027/",
+      "cfpUrl": "https://sessionize.com/regional-scrum-gatheringr-cape-town-2027",
       "cfpClosingDate": "2027-02-28",
       "eventStartDate": "2027-08-26",
       "eventEndDate": "2027-08-27",
@@ -7948,6 +7945,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -8267,6 +8265,28 @@
       "region": "Virtual",
       "categories": [
         "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "cloud-native-days-italy-2027",
+      "name": "Cloud Native Days Italy 2027",
+      "cfpUrl": "https://sessionize.com/cloud-native-days-italy-2027/",
+      "cfpClosingDate": "2027-03-07",
+      "eventStartDate": "2027-05-19",
+      "eventEndDate": "2027-05-20",
+      "eventUrl": "http://cloudnativedaysitaly.org/",
+      "location": "Bologna, Italy",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps"
       ],
       "organizer": {
         "name": "",
@@ -9807,6 +9827,31 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "cncf-toronto-2027-january-20-at-pwc-toronto",
+      "name": "CNCF Toronto 2027: January 20 at PwC Toronto",
+      "cfpUrl": "https://sessionize.com/cncf-toronto/",
+      "cfpClosingDate": "2027-11-30",
+      "eventStartDate": "2027-01-20",
+      "eventEndDate": "2027-01-20",
+      "eventUrl": "https://community.cncf.io/toronto/",
+      "location": "Toronto, Canada",
+      "region": "North America",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "CNCF Community",
+        "type": "community",
+        "parents": [
+          "CNCF",
+          "Linux Foundation"
+        ]
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
