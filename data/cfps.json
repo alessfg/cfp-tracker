@@ -1,77 +1,6 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "cfps": [
-    {
-      "id": "nodes-ai-online-2027",
-      "name": "NODES AI Online 2027",
-      "cfpUrl": "https://neo4j.com/nodes-ai/",
-      "cfpClosingDate": "2026-12-19",
-      "eventStartDate": "2027-04-15",
-      "eventEndDate": "2027-04-15",
-      "eventUrl": "https://neo4j.com/nodes-ai/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "Neo4j",
-        "type": "vendor",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "prc-career-talks-job-search-interview-prep",
-      "name": "PRC Career Talks: Job Search & Interview Prep",
-      "cfpUrl": "https://sessionize.com/prc-career-talks-2026",
-      "cfpClosingDate": "2026-12-19",
-      "eventStartDate": "2026-12-26",
-      "eventEndDate": "2026-12-26",
-      "eventUrl": "https://productionreadinesscouncil.org/events/job-search-interview-prep",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Agile & Leadership"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "pycon-us-2027",
-      "name": "PyCon US 2027",
-      "cfpUrl": "https://pretalx.com/pycon-us-2027/cfp",
-      "cfpClosingDate": "2026-12-19",
-      "eventStartDate": "2027-05-12",
-      "eventEndDate": "2027-05-18",
-      "eventUrl": "https://us.pycon.org/",
-      "location": "Long Beach, CA, USA",
-      "region": "North America",
-      "categories": [
-        "Open Source & Linux",
-        "Programming Languages"
-      ],
-      "organizer": {
-        "name": "Python Software Foundation",
-        "type": "foundation",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
     {
       "id": "bsides-san-diego-2027",
       "name": "BSides San Diego 2027",
@@ -557,6 +486,30 @@
         "parents": []
       },
       "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "budapest-data-ai-forum-2027",
+      "name": "Budapest Data+AI Forum 2027",
+      "cfpUrl": "https://sessionize.com/budapestdai27",
+      "cfpClosingDate": "2026-12-28",
+      "eventStartDate": "2027-05-10",
+      "eventEndDate": "2027-05-12",
+      "eventUrl": "https://budapestdata.hu/en",
+      "location": "Budapest, Hungary",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -1421,6 +1374,28 @@
       ]
     },
     {
+      "id": "web-days-convention",
+      "name": "Web Days Convention",
+      "cfpUrl": "https://conference-hall.io/web-days-convention",
+      "cfpClosingDate": "2026-12-31",
+      "eventStartDate": "2027-05-13",
+      "eventEndDate": "2027-05-13",
+      "eventUrl": "https://webdays.events/",
+      "location": "Aix-En-Provence, France",
+      "region": "Europe",
+      "categories": [
+        "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
+      ]
+    },
+    {
       "id": "women-in-power-series",
       "name": "Women In Power Series",
       "cfpUrl": "https://sessionize.com/women-in-power-series/",
@@ -1604,6 +1579,29 @@
         "developers.events",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "ai-product-day-2027",
+      "name": "AI Product Day 2027",
+      "cfpUrl": "https://conference-hall.io/ai-product-day-2027",
+      "cfpClosingDate": "2027-01-03",
+      "eventStartDate": "2027-03-22",
+      "eventEndDate": "2027-03-22",
+      "eventUrl": "https://www.ai-product-day.com/",
+      "location": "Paris, France",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Agile & Leadership"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
       ]
     },
     {
@@ -4284,6 +4282,7 @@
       },
       "sources": [
         "developers.events",
+        "conference-hall",
         "callingallpapers"
       ]
     },
@@ -5168,7 +5167,8 @@
         "parents": []
       },
       "sources": [
-        "developers.events"
+        "developers.events",
+        "conference-hall"
       ]
     },
     {
@@ -6180,6 +6180,28 @@
       ]
     },
     {
+      "id": "data-days-lille-2027",
+      "name": "Data Days Lille - 2027",
+      "cfpUrl": "https://conference-hall.io/data-days-lille-2027",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-03-26",
+      "eventEndDate": "2027-03-26",
+      "eventUrl": "https://days.data-lille.fr/2027/fr/",
+      "location": "Lille, Germany",
+      "region": "Europe",
+      "categories": [
+        "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
+      ]
+    },
+    {
       "id": "global-azure-milano-2027",
       "name": "Global Azure Milano 2027",
       "cfpUrl": "https://sessionize.com/global-azure-milano-2027",
@@ -6947,6 +6969,28 @@
       ]
     },
     {
+      "id": "fork-it-vietnam-hanoi-2027",
+      "name": "Fork it! – Vietnam, Hanoi 2027",
+      "cfpUrl": "https://conference-hall.io/fork-it-vietnam-hanoi-2027",
+      "cfpClosingDate": "2027-02-12",
+      "eventStartDate": "2027-05-22",
+      "eventEndDate": "2027-05-22",
+      "eventUrl": "https://www.forkit.community/events/2027-vietnam-hanoi",
+      "location": "Vietnam",
+      "region": "Asia-Pacific",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
+      ]
+    },
+    {
       "id": "global-power-platform-agent-bootcamp-online-2027",
       "name": "Global Power Platform & Agent Bootcamp Online 2027",
       "cfpUrl": "https://sessionize.com/gppb-2027-caba/",
@@ -7361,6 +7405,29 @@
       "categories": [
         "AI & ML",
         "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "dutch-clojure-days-2027",
+      "name": "Dutch Clojure Days 2027",
+      "cfpUrl": "https://sessionize.com/dutch-clojure-days-2027",
+      "cfpClosingDate": "2027-02-20",
+      "eventStartDate": "2027-05-15",
+      "eventEndDate": "2027-05-15",
+      "eventUrl": "https://clojuredays.org/",
+      "location": "Amsterdam, The Netherlands",
+      "region": "Europe",
+      "categories": [
+        "Programming Languages"
       ],
       "organizer": {
         "name": "",
@@ -7887,6 +7954,29 @@
       ]
     },
     {
+      "id": "polycloud-2027",
+      "name": "Polycloud 2027",
+      "cfpUrl": "https://conference-hall.io/polycloud-2027",
+      "cfpClosingDate": "2027-02-28",
+      "eventStartDate": "2027-05-22",
+      "eventEndDate": "2027-05-22",
+      "eventUrl": "https://polycloud.fr/",
+      "location": "Polytech Montpellier, France",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
+      ]
+    },
+    {
       "id": "regional-scrum-gathering-cape-town-2027",
       "name": "Regional Scrum Gathering® Cape Town 2027",
       "cfpUrl": "https://sessionize.com/regional-scrum-gatheringr-cape-town-2027",
@@ -7928,7 +8018,8 @@
         "parents": []
       },
       "sources": [
-        "developers.events"
+        "developers.events",
+        "conference-hall"
       ]
     },
     {
@@ -8301,6 +8392,28 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "azur-tech-summer-2027",
+      "name": "Azur Tech Summer 2027",
+      "cfpUrl": "https://conference-hall.io/azur-tech-summer-2027",
+      "cfpClosingDate": "2027-03-14",
+      "eventStartDate": "2027-07-01",
+      "eventEndDate": "2027-07-01",
+      "eventUrl": "https://www.telecom-valley.fr/azurtechsummer/",
+      "location": "Valbonne, France",
+      "region": "Europe",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
       ]
     },
     {
@@ -9072,6 +9185,28 @@
       ]
     },
     {
+      "id": "gaymer-festival-2027",
+      "name": "Gaymer Festival 2027",
+      "cfpUrl": "https://conference-hall.io/gaymer-festival-2027",
+      "cfpClosingDate": "2027-04-30",
+      "eventStartDate": "2027-07-15",
+      "eventEndDate": "2027-07-18",
+      "eventUrl": "",
+      "location": "Lyon, France",
+      "region": "Europe",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
+      ]
+    },
+    {
       "id": "wearedevelopers-world-congress-2027-2027-04-30",
       "name": "WeAreDevelopers World Congress 2027",
       "cfpUrl": "https://sessionize.com/wearedevelopers-world-congress-2027-no/",
@@ -9230,7 +9365,8 @@
         "parents": []
       },
       "sources": [
-        "developers.events"
+        "developers.events",
+        "conference-hall"
       ]
     },
     {
