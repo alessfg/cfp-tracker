@@ -1,258 +1,6 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "cfps": [
-    {
-      "id": "bsides-san-diego-2027",
-      "name": "BSides San Diego 2027",
-      "cfpUrl": "https://sessionize.com/bsides-san-diego-2027/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-03-27",
-      "eventEndDate": "2027-03-27",
-      "eventUrl": "https://www.bsidessd.org/",
-      "location": "San Diego, CA, USA",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "bsidessf-2027",
-      "name": "BSidesSF 2027",
-      "cfpUrl": "https://pretalx.com/bsidessf-2027/cfp",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-04-03",
-      "eventEndDate": "2027-04-04",
-      "eventUrl": "https://www.bsidessf.org/",
-      "location": "San Francisco, CA, USA",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "cms-conf-local-riga",
-      "name": "CMS Conf Local - Riga",
-      "cfpUrl": "https://sessionize.com/cms-conf-local-riga/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://cmsconf.com/local/riga-1",
-      "location": "Riga, Latvia",
-      "region": "Europe",
-      "categories": [
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "codemotion-roma-2027",
-      "name": "Codemotion Roma 2027",
-      "cfpUrl": "https://sessionize.com/codemotion-roma-2027",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-03-12",
-      "eventEndDate": "2027-03-12",
-      "eventUrl": "https://conferences.codemotion.com/roma/",
-      "location": "Rome, Italy",
-      "region": "Europe",
-      "categories": [
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "datagrillen-2027",
-      "name": "DataGrillen 2027",
-      "cfpUrl": "https://sessionize.com/datagrillen-2027/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-05-13",
-      "eventEndDate": "2027-05-14",
-      "eventUrl": "https://datagrillen.com/",
-      "location": "Lingen, Germany",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "global-power-platform-bootcamp-barcelona-2027",
-      "name": "Global Power Platform Bootcamp Barcelona 2027",
-      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-barcelona2027/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-02-19",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://powerplatformbcn.cat/",
-      "location": "Barcelona, Spain",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "openembedded-workshop-2027",
-      "name": "OpenEmbedded Workshop 2027",
-      "cfpUrl": "https://pretalx.com/openembedded-workshop-2027/cfp",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-02-01",
-      "eventEndDate": "2027-02-01",
-      "eventUrl": "https://pretalx.com/openembedded-workshop-2027/",
-      "location": "Brussels, Belgium",
-      "region": "Europe",
-      "categories": [
-        "Open Source & Linux"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "owasp-snowfroc-2027-call-for-trainers",
-      "name": "OWASP SnowFROC 2027 - Call for Trainers",
-      "cfpUrl": "https://sessionize.com/owasp-snowfroc-2027-cft/",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-03-24",
-      "eventEndDate": "2027-03-25",
-      "eventUrl": "https://snowfroc.com/",
-      "location": "Denver, CO, USA",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "OWASP Foundation",
-        "type": "foundation",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "pycon-de-2027",
-      "name": "PyCon DE 2027",
-      "cfpUrl": "https://pretalx.com/pyconde-2027/cfp",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-04-20",
-      "eventEndDate": "2027-04-22",
-      "eventUrl": "https://2027.pycon.de/",
-      "location": "Heidelberg, Germany",
-      "region": "Europe",
-      "categories": [
-        "Programming Languages"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "sugcon-europe-2027",
-      "name": "SUGCON Europe 2027",
-      "cfpUrl": "https://sessionize.com/sugcon-europe-2027",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-04-15",
-      "eventEndDate": "2027-04-16",
-      "eventUrl": "https://europe.sugcon.events/",
-      "location": "Alicante, Spain",
-      "region": "Europe",
-      "categories": [
-        "General Developer"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "univention-summit-2027",
-      "name": "Univention Summit 2027",
-      "cfpUrl": "https://pretalx.com/univention-summit-2027/cfp",
-      "cfpClosingDate": "2026-12-20",
-      "eventStartDate": "2027-01-20",
-      "eventEndDate": "2027-01-21",
-      "eventUrl": "https://www.univention-summit.com/",
-      "location": "Bremen, Germany",
-      "region": "Europe",
-      "categories": [
-        "Open Source & Linux"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
     {
       "id": "ai-copilot-summit-01-02-juni-2027",
       "name": "AI & Copilot Summit 01.-02. Juni 2027",
@@ -273,8 +21,30 @@
         "parents": []
       },
       "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "global-power-platform-bootcamp-barcelona-2027",
+      "name": "Global Power Platform Bootcamp Barcelona 2027",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-barcelona2027/",
+      "cfpClosingDate": "2026-12-21",
+      "eventStartDate": "2027-02-19",
+      "eventEndDate": "2027-02-20",
+      "eventUrl": "https://powerplatformbcn.cat/",
+      "location": "Barcelona, Spain",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
         "developers.events",
-        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -1278,28 +1048,6 @@
       ]
     },
     {
-      "id": "python-pescara",
-      "name": "Python Pescara",
-      "cfpUrl": "https://sessionize.com/python-pescara/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2026-12-21",
-      "eventEndDate": "2026-12-21",
-      "eventUrl": "https://pescara.python.it/",
-      "location": "Pescara, Italy",
-      "region": "Europe",
-      "categories": [
-        "Programming Languages"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "securitynativeeurope",
       "name": "SecurityNativeEurope",
       "cfpUrl": "https://sessionize.com/securitynativeeurope/",
@@ -1939,6 +1687,30 @@
       ]
     },
     {
+      "id": "sugcon-europe-2027",
+      "name": "SUGCON Europe 2027",
+      "cfpUrl": "https://sessionize.com/sugcon-europe-2027",
+      "cfpClosingDate": "2027-01-05",
+      "eventStartDate": "2027-04-15",
+      "eventEndDate": "2027-04-16",
+      "eventUrl": "https://europe.sugcon.events/",
+      "location": "Alicante, Spain",
+      "region": "Europe",
+      "categories": [
+        "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "agile-niort",
       "name": "Agile Niort",
       "cfpUrl": "https://sessionize.com/agile-niort-2027",
@@ -2221,12 +1993,12 @@
     {
       "id": "nashville-microsoft-ai-community-day-2027",
       "name": "Nashville Microsoft AI Community Day 2027",
-      "cfpUrl": "https://sessionize.com/nashville2027/",
+      "cfpUrl": "https://sessionize.com/nashville2027",
       "cfpClosingDate": "2027-01-08",
       "eventStartDate": "2027-04-02",
       "eventEndDate": "2027-04-02",
-      "eventUrl": "https://tndays.com/Nashville27",
-      "location": "Nashville, TN, USA",
+      "eventUrl": "https://www.communitydays.org/event/2027-04-02/nashville-microsoft-ai-community-day",
+      "location": "Nashville, Tennessee, United States",
       "region": "North America",
       "categories": [
         "AI & ML",
@@ -2238,6 +2010,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -3771,8 +3544,8 @@
       "location": "Tel Aviv, Israel",
       "region": "Middle East & Africa",
       "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Data & Databases",
+        "Programming Languages"
       ],
       "organizer": {
         "name": "",
@@ -4398,6 +4171,29 @@
       "sources": [
         "devopsdays",
         "developers.events"
+      ]
+    },
+    {
+      "id": "tenerife-winter-sessions-2027",
+      "name": "Tenerife Winter Sessions 2027",
+      "cfpUrl": "https://sessionize.com/tenerife-winter-sessions-2027/",
+      "cfpClosingDate": "2027-01-19",
+      "eventStartDate": "2027-01-30",
+      "eventEndDate": "2027-01-30",
+      "eventUrl": "https://www.linkedin.com/company/guarandinga-tech",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Programming Languages",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -5592,6 +5388,29 @@
       ]
     },
     {
+      "id": "ctrl-alt-defend",
+      "name": "Ctrl+Alt+Defend",
+      "cfpUrl": "https://sessionize.com/ctrl-alt-defend-2027/",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-03-25",
+      "eventEndDate": "2027-03-25",
+      "eventUrl": "",
+      "location": "Manchester, United Kingdom",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "data-c-il-2027",
       "name": "Data Céilí 2027",
       "cfpUrl": "https://sessionize.com/data-ceili-2027",
@@ -6655,6 +6474,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
@@ -7210,7 +7030,8 @@
       "location": "Helsinki, Finland",
       "region": "Europe",
       "categories": [
-        "Cloud Native & DevOps"
+        "Cloud Native & DevOps",
+        "Open Source & Linux"
       ],
       "organizer": {
         "name": "CNCF Community",
@@ -8115,6 +7936,31 @@
         "developers.events",
         "callingallpapers",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "devbcn-barcelona-developers-conference",
+      "name": "DevBcn — Barcelona Developers Conference",
+      "cfpUrl": "https://sessionize.com/devbcn-2027/",
+      "cfpClosingDate": "2027-03-01",
+      "eventStartDate": "2027-07-06",
+      "eventEndDate": "2027-07-07",
+      "eventUrl": "https://www.devbcn.com/",
+      "location": "Barcelona, Spain",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps",
+        "Programming Languages",
+        "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
