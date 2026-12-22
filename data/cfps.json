@@ -1,99 +1,6 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "cfps": [
-    {
-      "id": "ai-copilot-summit-01-02-juni-2027",
-      "name": "AI & Copilot Summit 01.-02. Juni 2027",
-      "cfpUrl": "https://sessionize.com/ai-copilot-summit-01-02-juni-2027",
-      "cfpClosingDate": "2026-12-21",
-      "eventStartDate": "2027-06-01",
-      "eventEndDate": "2027-06-02",
-      "eventUrl": "https://events.m365-summits.de/AICopilotSummit0102Juni2027",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "global-power-platform-bootcamp-barcelona-2027",
-      "name": "Global Power Platform Bootcamp Barcelona 2027",
-      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-barcelona2027/",
-      "cfpClosingDate": "2026-12-21",
-      "eventStartDate": "2027-02-19",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://powerplatformbcn.cat/",
-      "location": "Barcelona, Spain",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "piaf-2027",
-      "name": "PIAF 2027",
-      "cfpUrl": "https://sessionize.com/piaf-2027",
-      "cfpClosingDate": "2026-12-21",
-      "eventStartDate": "2027-03-19",
-      "eventEndDate": "2027-03-19",
-      "eventUrl": "https://www.linkedin.com/company/piaf-agile",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Other"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "the-linux-foundation-member-summit-2027",
-      "name": "The Linux Foundation Member Summit 2027",
-      "cfpUrl": "https://sessionize.com/lfms_2027",
-      "cfpClosingDate": "2026-12-21",
-      "eventStartDate": "2027-02-22",
-      "eventEndDate": "2027-02-23",
-      "eventUrl": "https://events.linuxfoundation.org/lf-member-summit",
-      "location": "Half Moon Bay, California, United States",
-      "region": "North America",
-      "categories": [
-        "Open Source & Linux"
-      ],
-      "organizer": {
-        "name": "Linux Foundation",
-        "type": "foundation",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "devfest-udaipur-2026",
       "name": "DevFest Udaipur 2026",
@@ -465,6 +372,28 @@
       },
       "sources": [
         "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "ai-fokus-2027",
+      "name": "AI fokus 2027",
+      "cfpUrl": "https://sessionize.com/ai-fokus-2027/",
+      "cfpClosingDate": "2026-12-31",
+      "eventStartDate": "2027-05-17",
+      "eventEndDate": "2027-05-18",
+      "eventUrl": "https://www.ai-fokus.se/",
+      "location": "Stockholm, Sweden",
+      "region": "Europe",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -4432,8 +4361,8 @@
       "eventStartDate": "2027-02-09",
       "eventEndDate": "2027-02-09",
       "eventUrl": "https://globalai.community/e/ydxzcb3c/register",
-      "location": "Virtual",
-      "region": "Virtual",
+      "location": "Auckland, New Zealand",
+      "region": "Asia-Pacific",
       "categories": [
         "AI & ML",
         "Microsoft Ecosystem"
@@ -5394,7 +5323,7 @@
       "cfpClosingDate": "2027-01-31",
       "eventStartDate": "2027-03-25",
       "eventEndDate": "2027-03-25",
-      "eventUrl": "",
+      "eventUrl": "https://www.ctrlaltdefend.co.uk/",
       "location": "Manchester, United Kingdom",
       "region": "Europe",
       "categories": [
@@ -6040,6 +5969,28 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "global-power-platform-bootcamp-malaga-2027",
+      "name": "Global Power Platform Bootcamp Malaga - 2027",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-malaga-2027/",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-02-20",
+      "eventEndDate": "2027-02-20",
+      "eventUrl": "https://www.powerplatformbootcamp.com/",
+      "location": "Málaga, Spain",
+      "region": "Europe",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -7752,9 +7703,9 @@
       ]
     },
     {
-      "id": "overture-member-summit",
-      "name": "Overture Member Summit",
-      "cfpUrl": "https://events.linuxfoundation.org/overture-member-summit/program/cfp/",
+      "id": "overture-maps-member-summit-2027",
+      "name": "Overture Maps Member Summit 2027",
+      "cfpUrl": "https://sessionize.com/overture-maps-member-summit-2027/",
       "cfpClosingDate": "2027-02-28",
       "eventStartDate": "2027-05-18",
       "eventEndDate": "2027-05-20",
@@ -7770,7 +7721,6 @@
         "parents": []
       },
       "sources": [
-        "linuxfoundation",
         "opentechcfps"
       ]
     },
@@ -8787,7 +8737,8 @@
       "location": "Santa Clara, California, United States",
       "region": "North America",
       "categories": [
-        "Other"
+        "AI & ML",
+        "Cloud Native & DevOps"
       ],
       "organizer": {
         "name": "",
@@ -8795,7 +8746,30 @@
         "parents": []
       },
       "sources": [
-        "callingallpapers"
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "ai-devsummit-2027",
+      "name": "AI DevSummit 2027",
+      "cfpUrl": "https://sessionize.com/ai-devsummit-2027/",
+      "cfpClosingDate": "2027-04-15",
+      "eventStartDate": "2027-09-08",
+      "eventEndDate": "2027-09-10",
+      "eventUrl": "https://aidevsummit.co/",
+      "location": "Santa Clara, CA, USA",
+      "region": "North America",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -8843,6 +8817,28 @@
       ]
     },
     {
+      "id": "api-world-2027",
+      "name": "API World 2027",
+      "cfpUrl": "https://sessionize.com/api-world-2027/",
+      "cfpClosingDate": "2027-04-16",
+      "eventStartDate": "2027-09-08",
+      "eventEndDate": "2027-09-10",
+      "eventUrl": "https://apiworld.co/",
+      "location": "Santa Clara, CA, USA",
+      "region": "North America",
+      "categories": [
+        "Web & Mobile"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "security-bsides-cdmx-2027",
       "name": "Security BSides CDMX 2027",
       "cfpUrl": "https://sessionize.com/bsidescdmx27/",
@@ -8887,6 +8883,28 @@
       "sources": [
         "developers.events",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "cto-de-lyon-meetup-du-29-avril-2027",
+      "name": "CTO de Lyon — Meetup du 29 avril 2027",
+      "cfpUrl": "https://conference-hall.io/cto-de-lyon-meetup-du-29-avril-2027",
+      "cfpClosingDate": "2027-04-23",
+      "eventStartDate": "2027-04-29",
+      "eventEndDate": "2027-04-29",
+      "eventUrl": "",
+      "location": "Lyon, France",
+      "region": "Europe",
+      "categories": [
+        "Meetups"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "conference-hall"
       ]
     },
     {
@@ -9211,8 +9229,7 @@
         "parents": []
       },
       "sources": [
-        "developers.events",
-        "conference-hall"
+        "developers.events"
       ]
     },
     {
