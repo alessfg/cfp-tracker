@@ -1,77 +1,6 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "cfps": [
-    {
-      "id": "devfest-udaipur-2026",
-      "name": "DevFest Udaipur 2026",
-      "cfpUrl": "https://sessionize.com/devfest-udaipur-2026",
-      "cfpClosingDate": "2026-12-22",
-      "eventStartDate": "2026-12-26",
-      "eventEndDate": "2026-12-26",
-      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-udaipur-presents-devfest-udaipur-2026",
-      "location": "Udaipur, India",
-      "region": "Asia-Pacific",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "devopsdays-raleigh-2027",
-      "name": "DevOpsDays Raleigh 2027",
-      "cfpUrl": "https://devopsdays.org/events/2027-raleigh/propose",
-      "cfpClosingDate": "2026-12-22",
-      "eventStartDate": "2027-04-27",
-      "eventEndDate": "2027-04-28",
-      "eventUrl": "https://devopsdays.org/events/2027-raleigh/",
-      "location": "Raleigh, NC, USA",
-      "region": "North America",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "DevOpsDays",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "devopsdays",
-        "developers.events"
-      ]
-    },
-    {
-      "id": "pydata-venice-day-2027",
-      "name": "PyData Venice Day 2027",
-      "cfpUrl": "https://sessionize.com/pydata-venice-day/",
-      "cfpClosingDate": "2026-12-22",
-      "eventStartDate": "2027-02-27",
-      "eventEndDate": "2027-02-27",
-      "eventUrl": "https://venice.pydata.org/pydata-venice-day-27/",
-      "location": "Mestre, Italy",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases",
-        "Programming Languages"
-      ],
-      "organizer": {
-        "name": "NumFOCUS",
-        "type": "foundation",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "nebraska-code-2027",
       "name": "Nebraska.Code() 2027",
@@ -80,7 +9,7 @@
       "eventStartDate": "2027-06-23",
       "eventEndDate": "2027-06-25",
       "eventUrl": "https://nebraskacode.amegala.com/",
-      "location": "Lincoln, Nebraska, United States",
+      "location": "Lincoln, NE, USA",
       "region": "North America",
       "categories": [
         "AI & ML",
@@ -92,6 +21,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -834,6 +764,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -1616,6 +1547,29 @@
       ]
     },
     {
+      "id": "piaf-2027",
+      "name": "PIAF 2027",
+      "cfpUrl": "https://sessionize.com/piaf-2027",
+      "cfpClosingDate": "2027-01-05",
+      "eventStartDate": "2027-03-19",
+      "eventEndDate": "2027-03-19",
+      "eventUrl": "https://www.linkedin.com/company/piaf-agile",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "sugcon-europe-2027",
       "name": "SUGCON Europe 2027",
       "cfpUrl": "https://sessionize.com/sugcon-europe-2027",
@@ -1781,13 +1735,13 @@
       ]
     },
     {
-      "id": "cyber-resilience-recovery-summit",
-      "name": "Cyber Resilience & Recovery Summit",
+      "id": "cyber-resilience-recovery-summit-2027",
+      "name": "Cyber Resilience & Recovery Summit 2027",
       "cfpUrl": "https://sessionize.com/cyber-resilience-recovery-summit",
       "cfpClosingDate": "2027-01-08",
       "eventStartDate": "2027-02-24",
       "eventEndDate": "2027-02-24",
-      "eventUrl": "https://www.securitysummits.com/event/ransomware-resilience-recovery-summit",
+      "eventUrl": "https://www.securitysummits.com/event/ransomware-resilience-recovery-summit/",
       "location": "Virtual",
       "region": "Virtual",
       "categories": [
@@ -1799,6 +1753,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -1896,6 +1851,28 @@
       ]
     },
     {
+      "id": "issta-2027",
+      "name": "ISSTA 2027",
+      "cfpUrl": "https://conf.researchr.org/dates/issta-2027",
+      "cfpClosingDate": "2027-01-08",
+      "eventStartDate": "2027-09-07",
+      "eventEndDate": "2027-09-10",
+      "eventUrl": "https://conf.researchr.org/home/issta-2027",
+      "location": "Singapore",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "jnation",
       "name": "JNation",
       "cfpUrl": "https://sessionize.com/jnation-2027/",
@@ -1926,8 +1903,8 @@
       "cfpClosingDate": "2027-01-08",
       "eventStartDate": "2027-04-02",
       "eventEndDate": "2027-04-02",
-      "eventUrl": "https://www.communitydays.org/event/2027-04-02/nashville-microsoft-ai-community-day",
-      "location": "Nashville, Tennessee, United States",
+      "eventUrl": "https://tndays.com/Nashville27",
+      "location": "Nashville, TN, USA",
       "region": "North America",
       "categories": [
         "AI & ML",
@@ -1939,6 +1916,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -2062,29 +2040,6 @@
       ]
     },
     {
-      "id": "flutter-community-ai-circle-live-stream",
-      "name": "Flutter Community AI Circle Live Stream 💙🐦",
-      "cfpUrl": "https://sessionize.com/fcaic/",
-      "cfpClosingDate": "2027-01-09",
-      "eventStartDate": "2026-12-22",
-      "eventEndDate": "2026-12-22",
-      "eventUrl": "https://ai.fluttercommunity.dev/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "jax-architecture-summit",
       "name": "JAX Architecture Summit",
       "cfpUrl": "https://sessionize.com/jax-architecture-summit",
@@ -2127,6 +2082,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -2950,6 +2906,29 @@
       ]
     },
     {
+      "id": "amp-day-lausanne-2027",
+      "name": "aMP Day Lausanne 2027",
+      "cfpUrl": "https://sessionize.com/ampday-lausanne-2027/",
+      "cfpClosingDate": "2027-01-15",
+      "eventStartDate": "2027-03-03",
+      "eventEndDate": "2027-03-03",
+      "eventUrl": "https://ampcommunity.org/amp-day-lausanne-2027/",
+      "location": "Lausanne, Switzerland",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "aws-user-group-s-o-paulo-apresenta-linuxfest",
       "name": "AWS User Group São Paulo Apresenta: LinuxFest",
       "cfpUrl": "https://sessionize.com/aws-user-group-sao-paulo-linuxfest",
@@ -3370,6 +3349,29 @@
       ]
     },
     {
+      "id": "qa-test-safety-cybersecurity-2027",
+      "name": "QA&TEST Safety & Cybersecurity 2027",
+      "cfpUrl": "https://safety.qatest.org/call-for-papers-2027/?lang=en",
+      "cfpClosingDate": "2027-01-15",
+      "eventStartDate": "2027-04-21",
+      "eventEndDate": "2027-04-22",
+      "eventUrl": "https://safety.qatest.org/?lang=en",
+      "location": "Madrid, Spain",
+      "region": "Europe",
+      "categories": [
+        "Security",
+        "Software Engineering"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "rubyconf-2027",
       "name": "RubyConf 2027",
       "cfpUrl": "https://sessionize.com/rubyconf-2027",
@@ -3389,6 +3391,29 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "scottish-microsoft-security-community",
+      "name": "Scottish Microsoft Security Community",
+      "cfpUrl": "https://sessionize.com/scottish-microsoft-security-commu/",
+      "cfpClosingDate": "2027-01-15",
+      "eventStartDate": "2027-02-24",
+      "eventEndDate": "2027-02-24",
+      "eventUrl": "https://luma.com/gps249vr",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Security",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -3413,6 +3438,28 @@
       "sources": [
         "developers.events",
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "agentic-ai-santo-domingo",
+      "name": "Agentic AI Santo Domingo",
+      "cfpUrl": "https://sessionize.com/agentic-ai-santo-domingo/",
+      "cfpClosingDate": "2027-01-16",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-30",
+      "eventUrl": "",
+      "location": "Santo Domingo, Dominican Republic",
+      "region": "Latin America",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -4473,12 +4520,12 @@
     },
     {
       "id": "day-of-data-atlanta-2027",
-      "name": "Day Of Data Atlanta 2027",
-      "cfpUrl": "https://sessionize.com/day-of-data-atlanta-2027/",
+      "name": "Day of Data Atlanta 2027",
+      "cfpUrl": "https://sessionize.com/day-of-data-atlanta-2027",
       "cfpClosingDate": "2027-01-23",
       "eventStartDate": "2027-03-12",
       "eventEndDate": "2027-03-13",
-      "eventUrl": "https://dayofdata.org/2027-03-13-dayofdata1167/",
+      "eventUrl": "https://dayofdata.org/",
       "location": "Alpharetta, GA, USA",
       "region": "North America",
       "categories": [
@@ -4490,6 +4537,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
@@ -4943,6 +4991,28 @@
       ]
     },
     {
+      "id": "qualicon-2027",
+      "name": "Qualicon 2027",
+      "cfpUrl": "https://gamequality.org/qualicon/call-for-submissions/",
+      "cfpClosingDate": "2027-01-29",
+      "eventStartDate": "2027-05-19",
+      "eventEndDate": "2027-05-20",
+      "eventUrl": "https://gamequality.org/qualicon/",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
       "id": "sreday-nyc-2027-q1",
       "name": "SREday NYC 2027 Q1",
       "cfpUrl": "https://cfp.ninja/e/sreday-2027-nyc-q1",
@@ -4985,28 +5055,6 @@
       },
       "sources": [
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "azure-in-the-atl",
-      "name": "Azure in the ATL",
-      "cfpUrl": "https://sessionize.com/azure-in-the-atl/",
-      "cfpClosingDate": "2027-01-30",
-      "eventStartDate": "2026-12-22",
-      "eventEndDate": "2026-12-22",
-      "eventUrl": "https://www.meetup.com/Azure-in-the-ATL",
-      "location": "Atlanta, GA, USA",
-      "region": "North America",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
@@ -6292,6 +6340,50 @@
       ]
     },
     {
+      "id": "devopsdays-houston-2027",
+      "name": "DevOpsDays Houston 2027",
+      "cfpUrl": "https://talks.devopsdays.org/devopsdays-houston-2027/cfp",
+      "cfpClosingDate": "2027-02-05",
+      "eventStartDate": "2027-04-13",
+      "eventEndDate": "2027-04-14",
+      "eventUrl": "https://devopsdays.org/events/2027-houston/",
+      "location": "Houston, TX, USA",
+      "region": "North America",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "DevOpsDays",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "devopsdays"
+      ]
+    },
+    {
+      "id": "future-ready-stage-ai-tech-finance-showcase",
+      "name": "Future Ready Stage: AI, Tech & Finance Showcase",
+      "cfpUrl": "https://sessionize.com/future-ready-stage-2027/",
+      "cfpClosingDate": "2027-02-05",
+      "eventStartDate": "2027-02-23",
+      "eventEndDate": "2027-02-23",
+      "eventUrl": "https://flowealth.org/programs/",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "global-power-platform-and-agentic-ai-summit-2027",
       "name": "Global Power Platform and Agentic AI Summit 2027",
       "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-2027-aba/",
@@ -6417,7 +6509,7 @@
       "location": "Vicenza, Italy",
       "region": "Europe",
       "categories": [
-        "Other"
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "",
@@ -6448,6 +6540,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -6810,6 +6903,28 @@
       ]
     },
     {
+      "id": "global-power-platform-bootcamp-2027-vizag-edition",
+      "name": "Global Power Platform Bootcamp 2027 – Vizag Edition",
+      "cfpUrl": "https://sessionize.com/data-analytic-group-gppbvizag-2027/",
+      "cfpClosingDate": "2027-02-14",
+      "eventStartDate": "2027-02-20",
+      "eventEndDate": "2027-02-20",
+      "eventUrl": "https://www.meetup.com/dataanalyticgroup/",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "cackalackycon-2027",
       "name": "cackalackycon|2027",
       "cfpUrl": "https://sessionize.com/cackalackycon2027",
@@ -7023,6 +7138,29 @@
       ]
     },
     {
+      "id": "thundersec",
+      "name": "ThunderSec",
+      "cfpUrl": "https://sessionize.com/thundersec/",
+      "cfpClosingDate": "2027-02-15",
+      "eventStartDate": "2027-03-05",
+      "eventEndDate": "2027-03-05",
+      "eventUrl": "",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "pycon-austria-2027",
       "name": "PyCon Austria 2027",
       "cfpUrl": "https://pads.c3w.at/form/#/2/form/view/FN3sb4BjxkdA09ss-xhQfh2OO4hvXUBuzwaOoGUJdTw/",
@@ -7196,7 +7334,7 @@
       "eventStartDate": "2027-05-15",
       "eventEndDate": "2027-05-15",
       "eventUrl": "https://clojuredays.org/",
-      "location": "Amsterdam, The Netherlands",
+      "location": "Weesp, Netherlands",
       "region": "Europe",
       "categories": [
         "Programming Languages"
@@ -7207,6 +7345,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "callingallpapers",
         "opentechcfps"
       ]
@@ -7337,6 +7476,28 @@
       "region": "Europe",
       "categories": [
         "General Developer"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "hustef-2027",
+      "name": "HUSTEF 2027",
+      "cfpUrl": "https://hustef.com/call-for-proposals_27/",
+      "cfpClosingDate": "2027-02-24",
+      "eventStartDate": "2027-10-12",
+      "eventEndDate": "2027-10-14",
+      "eventUrl": "https://hustef.com/",
+      "location": "Budapest, Hungary",
+      "region": "Europe",
+      "categories": [
+        "Other"
       ],
       "organizer": {
         "name": "",
@@ -8396,12 +8557,12 @@
     },
     {
       "id": "atlanta-cloud-ai-conference-2027",
-      "name": "Atlanta Cloud+AI Conference 2027",
-      "cfpUrl": "https://sessionize.com/atlanta-cloudai-conference-2027/",
+      "name": "Atlanta Cloud + AI Conference 2027",
+      "cfpUrl": "https://sessionize.com/atlanta-cloudai-conference-2027",
       "cfpClosingDate": "2027-03-24",
       "eventStartDate": "2027-04-24",
       "eventEndDate": "2027-04-24",
-      "eventUrl": "https://atlcloudconf.com/",
+      "eventUrl": "https://atlantacloudconference.com/",
       "location": "Marietta, GA, USA",
       "region": "North America",
       "categories": [
@@ -8414,6 +8575,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
@@ -8453,6 +8615,29 @@
       "region": "Virtual",
       "categories": [
         "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
+      ]
+    },
+    {
+      "id": "agile-testing-days-2027",
+      "name": "Agile Testing Days 2027",
+      "cfpUrl": "https://agiletestingdays.com/call-for-papers/",
+      "cfpClosingDate": "2027-03-28",
+      "eventStartDate": "2027-11-22",
+      "eventEndDate": "2027-11-25",
+      "eventUrl": "https://agiletestingdays.com/",
+      "location": "Potsdam, Germany & Online",
+      "region": "Europe",
+      "categories": [
+        "Software Engineering",
+        "Agile & Leadership"
       ],
       "organizer": {
         "name": "",
@@ -8737,8 +8922,7 @@
       "location": "Santa Clara, California, United States",
       "region": "North America",
       "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Other"
       ],
       "organizer": {
         "name": "",
@@ -8746,30 +8930,7 @@
         "parents": []
       },
       "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "ai-devsummit-2027",
-      "name": "AI DevSummit 2027",
-      "cfpUrl": "https://sessionize.com/ai-devsummit-2027/",
-      "cfpClosingDate": "2027-04-15",
-      "eventStartDate": "2027-09-08",
-      "eventEndDate": "2027-09-10",
-      "eventUrl": "https://aidevsummit.co/",
-      "location": "Santa Clara, CA, USA",
-      "region": "North America",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
+        "callingallpapers"
       ]
     },
     {
@@ -8817,17 +8978,17 @@
       ]
     },
     {
-      "id": "api-world-2027",
-      "name": "API World 2027",
-      "cfpUrl": "https://sessionize.com/api-world-2027/",
-      "cfpClosingDate": "2027-04-16",
-      "eventStartDate": "2027-09-08",
-      "eventEndDate": "2027-09-10",
-      "eventUrl": "https://apiworld.co/",
-      "location": "Santa Clara, CA, USA",
-      "region": "North America",
+      "id": "qa-test-embedded-2027",
+      "name": "QA&TEST Embedded 2027",
+      "cfpUrl": "https://embedded.qatest.org/call-for-papers-2027/?lang=en",
+      "cfpClosingDate": "2027-04-15",
+      "eventStartDate": "2027-10-20",
+      "eventEndDate": "2027-10-22",
+      "eventUrl": "https://embedded.qatest.org/?lang=en",
+      "location": "Bilbao, Spain",
+      "region": "Europe",
       "categories": [
-        "Web & Mobile"
+        "Software Engineering"
       ],
       "organizer": {
         "name": "",
@@ -8835,7 +8996,7 @@
         "parents": []
       },
       "sources": [
-        "opentechcfps"
+        "developers.events"
       ]
     },
     {
@@ -8883,6 +9044,29 @@
       "sources": [
         "developers.events",
         "opentechcfps"
+      ]
+    },
+    {
+      "id": "qrs-2027-software-quality-reliability-and-security",
+      "name": "QRS 2027 - Software Quality, Reliability, and Security",
+      "cfpUrl": "https://qrs27.techconf.org/submission",
+      "cfpClosingDate": "2027-04-20",
+      "eventStartDate": "2027-07-20",
+      "eventEndDate": "2027-07-22",
+      "eventUrl": "https://qrs27.techconf.org/",
+      "location": "Paris, France",
+      "region": "Europe",
+      "categories": [
+        "Security",
+        "Software Engineering"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events"
       ]
     },
     {
