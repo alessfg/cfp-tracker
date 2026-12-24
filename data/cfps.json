@@ -1,55 +1,6 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "cfps": [
-    {
-      "id": "nebraska-code-2027",
-      "name": "Nebraska.Code() 2027",
-      "cfpUrl": "https://sessionize.com/nebraska-code-2027",
-      "cfpClosingDate": "2026-12-23",
-      "eventStartDate": "2027-06-23",
-      "eventEndDate": "2027-06-25",
-      "eventUrl": "https://nebraskacode.amegala.com/",
-      "location": "Lincoln, NE, USA",
-      "region": "North America",
-      "categories": [
-        "AI & ML",
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "planetnix-2027",
-      "name": "PlanetNix 2027",
-      "cfpUrl": "https://sessionize.com/planet-nix-2027/",
-      "cfpClosingDate": "2026-12-23",
-      "eventStartDate": "2027-04-01",
-      "eventEndDate": "2027-04-02",
-      "eventUrl": "https://planetnix.com/",
-      "location": "Pasadena, CA, USA",
-      "region": "North America",
-      "categories": [
-        "Open Source & Linux"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "conf42-devops-2027",
       "name": "Conf42 DevOps 2027",
@@ -756,6 +707,8 @@
       "location": "Bangkok, Thailand",
       "region": "Asia-Pacific",
       "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -1861,7 +1814,7 @@
       "location": "Singapore",
       "region": "Asia-Pacific",
       "categories": [
-        "Other"
+        "Software Engineering"
       ],
       "organizer": {
         "name": "",
@@ -3941,28 +3894,6 @@
       ]
     },
     {
-      "id": "data-engineers-in-toronto",
-      "name": "Data Engineers in Toronto",
-      "cfpUrl": "https://sessionize.com/data-engineers-in-toronto/",
-      "cfpClosingDate": "2027-01-18",
-      "eventStartDate": "2027-01-11",
-      "eventEndDate": "2027-01-11",
-      "eventUrl": "https://www.meetup.com/data-engineers-in-toronto/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "global-ai-bootcamp-2027",
       "name": "Global AI Bootcamp 2027",
       "cfpUrl": "https://sessionize.com/global-ai-bootcamp-castellon-2027/",
@@ -4761,6 +4692,30 @@
       ]
     },
     {
+      "id": "planetnix-2027",
+      "name": "PlanetNix 2027",
+      "cfpUrl": "https://sessionize.com/planet-nix-2027/",
+      "cfpClosingDate": "2027-01-27",
+      "eventStartDate": "2027-04-01",
+      "eventEndDate": "2027-04-02",
+      "eventUrl": "https://planetnix.com/",
+      "location": "Pasadena, CA, USA",
+      "region": "North America",
+      "categories": [
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "sreday-warsaw-2027-q1",
       "name": "SREday Warsaw 2027 Q1",
       "cfpUrl": "https://cfp.ninja/e/sreday-2027-warsaw-q1",
@@ -5001,7 +4956,7 @@
       "location": "Virtual",
       "region": "Virtual",
       "categories": [
-        "Other"
+        "Software Engineering"
       ],
       "organizer": {
         "name": "",
@@ -7144,9 +7099,9 @@
       "cfpClosingDate": "2027-02-15",
       "eventStartDate": "2027-03-05",
       "eventEndDate": "2027-03-05",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
+      "eventUrl": "https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su",
+      "location": "Mesa, AZ, USA",
+      "region": "North America",
       "categories": [
         "AI & ML",
         "Cloud Native & DevOps"
@@ -7487,6 +7442,31 @@
       ]
     },
     {
+      "id": "kcd-beijing-vllm-2027",
+      "name": "KCD Beijing + vLLM 2027",
+      "cfpUrl": "https://sessionize.com/kcd-beijing-vllm-2027/",
+      "cfpClosingDate": "2027-02-21",
+      "eventStartDate": "2027-03-20",
+      "eventEndDate": "2027-03-20",
+      "eventUrl": "https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "CNCF Community",
+        "type": "community",
+        "parents": [
+          "CNCF",
+          "Linux Foundation"
+        ]
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "hustef-2027",
       "name": "HUSTEF 2027",
       "cfpUrl": "https://hustef.com/call-for-proposals_27/",
@@ -7497,7 +7477,7 @@
       "location": "Budapest, Hungary",
       "region": "Europe",
       "categories": [
-        "Other"
+        "General Developer"
       ],
       "organizer": {
         "name": "",
@@ -7506,6 +7486,29 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "weblica-2027",
+      "name": "Weblica 2027",
+      "cfpUrl": "https://sessionize.com/weblica-2027/",
+      "cfpClosingDate": "2027-02-24",
+      "eventStartDate": "2027-05-07",
+      "eventEndDate": "2027-05-07",
+      "eventUrl": "https://weblica.hr/",
+      "location": "Čakovec, Croatia",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -9859,6 +9862,29 @@
       "region": "Virtual",
       "categories": [
         "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "claude-community-vienna",
+      "name": "Claude Community Vienna",
+      "cfpUrl": "https://sessionize.com/claude-community-vienna/",
+      "cfpClosingDate": "2027-10-20",
+      "eventStartDate": "2027-01-21",
+      "eventEndDate": "2027-01-21",
+      "eventUrl": "https://claudecommunity.at/",
+      "location": "Vienna, Austria",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps",
+        "Security"
       ],
       "organizer": {
         "name": "",
