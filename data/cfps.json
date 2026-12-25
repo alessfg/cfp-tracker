@@ -1,52 +1,6 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "cfps": [
-    {
-      "id": "conf42-devops-2027",
-      "name": "Conf42 DevOps 2027",
-      "cfpUrl": "https://cfp.ninja/e/conf42-devops-2027",
-      "cfpClosingDate": "2026-12-24",
-      "eventStartDate": "2027-01-21",
-      "eventEndDate": "2027-01-21",
-      "eventUrl": "https://www.conf42.com/devops2027",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "teams-user-group-nuremberg-teamsnue",
-      "name": "Teams User Group Nuremberg (#TeamsNue)",
-      "cfpUrl": "https://sessionize.com/TeamsNue/",
-      "cfpClosingDate": "2026-12-25",
-      "eventStartDate": "2027-01-28",
-      "eventEndDate": "2027-01-28",
-      "eventUrl": "https://intellity.net/",
-      "location": "Schwabach, Germany",
-      "region": "Europe",
-      "categories": [
-        "Meetups",
-        "AI & ML",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
     {
       "id": "budapest-data-ai-forum-2027",
       "name": "Budapest Data+AI Forum 2027",
@@ -5953,6 +5907,28 @@
       ]
     },
     {
+      "id": "global-azure-bulgaria-2027",
+      "name": "Global Azure Bulgaria 2027",
+      "cfpUrl": "https://sessionize.com/global-azure-bulgaria-2027/",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-04-10",
+      "eventEndDate": "2027-04-10",
+      "eventUrl": "https://globalazurebulgaria2027.eventbrite.com/",
+      "location": "Sofia, Bulgaria",
+      "region": "Europe",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "global-azure-milano-2027",
       "name": "Global Azure Milano 2027",
       "cfpUrl": "https://sessionize.com/global-azure-milano-2027",
@@ -6858,6 +6834,30 @@
       ]
     },
     {
+      "id": "agentic-azure-insights",
+      "name": "Agentic Azure Insights",
+      "cfpUrl": "https://sessionize.com/agentic-azure-insights",
+      "cfpClosingDate": "2027-02-14",
+      "eventStartDate": "2027-03-01",
+      "eventEndDate": "2027-03-07",
+      "eventUrl": "https://agenticazureinsights.com/",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "global-power-platform-bootcamp-2027-vizag-edition",
       "name": "Global Power Platform Bootcamp 2027 – Vizag Edition",
       "cfpUrl": "https://sessionize.com/data-analytic-group-gppbvizag-2027/",
@@ -7258,30 +7258,6 @@
       ]
     },
     {
-      "id": "agentic-azure-insights",
-      "name": "Agentic Azure Insights",
-      "cfpUrl": "https://sessionize.com/agentic-azure-insights",
-      "cfpClosingDate": "2027-02-20",
-      "eventStartDate": "2027-03-01",
-      "eventEndDate": "2027-03-07",
-      "eventUrl": "https://agenticazureinsights.com/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "dutch-clojure-days-2027",
       "name": "Dutch Clojure Days 2027",
       "cfpUrl": "https://sessionize.com/dutch-clojure-days-2027",
@@ -7439,31 +7415,6 @@
       },
       "sources": [
         "developers.events"
-      ]
-    },
-    {
-      "id": "kcd-beijing-vllm-2027",
-      "name": "KCD Beijing + vLLM 2027",
-      "cfpUrl": "https://sessionize.com/kcd-beijing-vllm-2027/",
-      "cfpClosingDate": "2027-02-21",
-      "eventStartDate": "2027-03-20",
-      "eventEndDate": "2027-03-20",
-      "eventUrl": "https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "CNCF Community",
-        "type": "community",
-        "parents": [
-          "CNCF",
-          "Linux Foundation"
-        ]
-      },
-      "sources": [
-        "opentechcfps"
       ]
     },
     {
