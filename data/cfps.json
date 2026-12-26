@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "cfps": [
     {
       "id": "budapest-data-ai-forum-2027",
@@ -489,30 +489,6 @@
         "parents": []
       },
       "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "global-power-platform-agent-bootcamp-2027-vancouver",
-      "name": "Global Power Platform & Agent Bootcamp 2027 - Vancouver",
-      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-van",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-18",
-      "eventEndDate": "2027-02-18",
-      "eventUrl": "https://www.powerplatformbootcamp.com/",
-      "location": "Vancouver, Canada",
-      "region": "North America",
-      "categories": [
-        "AI & ML",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -3462,6 +3438,30 @@
       },
       "sources": [
         "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "global-power-platform-agent-bootcamp-2027-vancouver",
+      "name": "Global Power Platform & Agent Bootcamp 2027 - Vancouver",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-van",
+      "cfpClosingDate": "2027-01-16",
+      "eventStartDate": "2027-02-18",
+      "eventEndDate": "2027-02-18",
+      "eventUrl": "https://www.powerplatformbootcamp.com/",
+      "location": "Vancouver, Canada",
+      "region": "North America",
+      "categories": [
+        "AI & ML",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
