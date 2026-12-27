@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "cfps": [
     {
       "id": "budapest-data-ai-forum-2027",
@@ -54,7 +54,7 @@
       "cfpClosingDate": "2026-12-29",
       "eventStartDate": "2027-01-23",
       "eventEndDate": "2027-01-23",
-      "eventUrl": "https://cloudengineeringsummit.org/",
+      "eventUrl": "https://aierasummit.com/",
       "location": "Casablanca, Morocco",
       "region": "Middle East & Africa",
       "categories": [
@@ -976,28 +976,6 @@
       "sources": [
         "developers.events",
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "data-platform-globalhebrew",
-      "name": "Data Platform GlobalHebrew",
-      "cfpUrl": "https://sessionize.com/data-platform-globalhebrew/",
-      "cfpClosingDate": "2027-01-01",
-      "eventStartDate": "2026-12-27",
-      "eventEndDate": "2026-12-27",
-      "eventUrl": "https://globalhebrew.github.io/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
@@ -4054,6 +4032,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
@@ -5487,6 +5466,28 @@
       ]
     },
     {
+      "id": "global-azure-torino-2027",
+      "name": "Global Azure Torino 2027",
+      "cfpUrl": "https://sessionize.com/global-azure-torino-2027/",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-04-10",
+      "eventEndDate": "2027-04-10",
+      "eventUrl": "https://torino.azuremeetup.it/",
+      "location": "Turin, Italy",
+      "region": "Europe",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "global-power-platform-bootcamp-2027-2027-01-31",
       "name": "Global Power Platform Bootcamp 2027",
       "cfpUrl": "https://sessionize.com/gppb-pune-2027/",
@@ -5862,6 +5863,28 @@
       ]
     },
     {
+      "id": "aws-community-day-egypt-2027",
+      "name": "AWS Community Day Egypt 2027",
+      "cfpUrl": "https://sessionize.com/aws-community-day-egypt-2027/",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-04-17",
+      "eventEndDate": "2027-04-17",
+      "eventUrl": "https://awscommunityegypt.com/",
+      "location": "Giza, Egypt",
+      "region": "Middle East & Africa",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "AWS Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "bug-bash-dc-2027",
       "name": "Bug Bash DC 2027",
       "cfpUrl": "https://sessionize.com/bug-bash-dc-2027",
@@ -5925,6 +5948,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
@@ -5968,6 +5992,31 @@
         "name": "Microsoft Community",
         "type": "community",
         "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "kcd-cairo-2027",
+      "name": "KCD Cairo 2027",
+      "cfpUrl": "https://sessionize.com/kcd-cairo-2027/",
+      "cfpClosingDate": "2027-02-01",
+      "eventStartDate": "2027-04-16",
+      "eventEndDate": "2027-04-16",
+      "eventUrl": "https://kcdcairo.com/",
+      "location": "Cairo, Egypt",
+      "region": "Middle East & Africa",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "CNCF Community",
+        "type": "community",
+        "parents": [
+          "CNCF",
+          "Linux Foundation"
+        ]
       },
       "sources": [
         "opentechcfps"
@@ -7112,6 +7161,7 @@
         "parents": []
       },
       "sources": [
+        "developers.events",
         "opentechcfps"
       ]
     },
