@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "cfps": [
     {
       "id": "budapest-data-ai-forum-2027",
@@ -700,29 +700,6 @@
       ]
     },
     {
-      "id": "owasp-appsec-italy-2027-call-for-trainings",
-      "name": "OWASP AppSec Italy 2027 - Call for Trainings",
-      "cfpUrl": "https://sessionize.com/owasp-appsec-italy-2027-call-for-trainings",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-06-16",
-      "eventEndDate": "2027-06-17",
-      "eventUrl": "https://owasp.github.io/www-chapter-italy/events/OWASPItalyDay2026-06-18",
-      "location": "Cagliari, Italy",
-      "region": "Europe",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "OWASP Foundation",
-        "type": "foundation",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "power-bi-fabric-barcelona-january-2027",
       "name": "Power BI & Fabric Barcelona January 2027",
       "cfpUrl": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027/",
@@ -1170,6 +1147,29 @@
       ]
     },
     {
+      "id": "gurmeet-search-lab-cyber-awareness-phishing-data-breach-and-website-security",
+      "name": "Gurmeet Search Lab Cyber Awareness: Phishing, Data Breach and Website Security",
+      "cfpUrl": "https://sessionize.com/gurmeet-search-lab-cyber-awareness/",
+      "cfpClosingDate": "2027-01-03",
+      "eventStartDate": "2027-01-10",
+      "eventEndDate": "2027-01-10",
+      "eventUrl": "https://www.instagram.com/gurmeetresearchlab",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Data & Databases",
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "posette-an-event-for-postgres-2027",
       "name": "POSETTE: An Event for Postgres 2027",
       "cfpUrl": "https://sessionize.com/posette2027",
@@ -1427,6 +1427,29 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "power-pages-dev-summit-2027",
+      "name": "POWER PAGES DEV SUMMIT 2027",
+      "cfpUrl": "https://sessionize.com/POWER-PAGES-DEV-SUMMIT-2027/",
+      "cfpClosingDate": "2027-01-05",
+      "eventStartDate": "2027-01-09",
+      "eventEndDate": "2027-01-09",
+      "eventUrl": "https://www.linkedin.com/events/7542672761589153792/?viewAsMember=true",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -1894,6 +1917,30 @@
       "organizer": {
         "name": "",
         "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "january-gdg-meetup",
+      "name": "January GDG Meetup",
+      "cfpUrl": "https://sessionize.com/january-gdg-meetup/",
+      "cfpClosingDate": "2027-01-09",
+      "eventStartDate": "2027-01-26",
+      "eventEndDate": "2027-01-26",
+      "eventUrl": "https://gdg.community.dev/gdg-cape-town/",
+      "location": "Cape Town, South Africa",
+      "region": "Middle East & Africa",
+      "categories": [
+        "Meetups",
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "Google Developer Groups",
+        "type": "community",
         "parents": []
       },
       "sources": [
@@ -3729,6 +3776,28 @@
       ]
     },
     {
+      "id": "we-shield-cyber-2026",
+      "name": "We Shield Cyber 2026",
+      "cfpUrl": "https://sessionize.com/weshieldcyber2026/",
+      "cfpClosingDate": "2027-01-17",
+      "eventStartDate": "2027-01-22",
+      "eventEndDate": "2027-01-22",
+      "eventUrl": "https://wsc.kucc.ku.edu.np/",
+      "location": "Dhulikhel, Nepal",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "2027-applied-machine-learning-conference-2027-01-18",
       "name": "2027 Applied Machine Learning Conference",
       "cfpUrl": "https://sessionize.com/2027-applied-machine-learning-conference",
@@ -4337,6 +4406,29 @@
       ]
     },
     {
+      "id": "owasp-appsec-italy-2027-call-for-trainings",
+      "name": "OWASP AppSec Italy 2027 - Call for Trainings",
+      "cfpUrl": "https://sessionize.com/owasp-appsec-italy-2027-call-for-trainings",
+      "cfpClosingDate": "2027-01-22",
+      "eventStartDate": "2027-06-16",
+      "eventEndDate": "2027-06-17",
+      "eventUrl": "https://owasp.github.io/www-chapter-italy/events/OWASPItalyDay2026-06-18",
+      "location": "Cagliari, Italy",
+      "region": "Europe",
+      "categories": [
+        "Security"
+      ],
+      "organizer": {
+        "name": "OWASP Foundation",
+        "type": "foundation",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "2027-global-power-platform-bootcamp-south-africa",
       "name": "2027 Global Power Platform Bootcamp South Africa",
       "cfpUrl": "https://sessionize.com/2027-global-power-platform-bootcamp-SA/",
@@ -4599,6 +4691,28 @@
       "sources": [
         "developers.events",
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "thai-programmer-association-community-events",
+      "name": "Thai Programmer Association Community Events",
+      "cfpUrl": "https://sessionize.com/thai-programmer-association-community-events/",
+      "cfpClosingDate": "2027-01-25",
+      "eventStartDate": "2027-03-21",
+      "eventEndDate": "2027-03-21",
+      "eventUrl": "https://thaiprogrammer.org/",
+      "location": "Bangkok, Thailand",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Meetups"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -5865,7 +5979,7 @@
     {
       "id": "aws-community-day-egypt-2027",
       "name": "AWS Community Day Egypt 2027",
-      "cfpUrl": "https://sessionize.com/aws-community-day-egypt-2027/",
+      "cfpUrl": "https://sessionize.com/aws-community-day-egypt-2027",
       "cfpClosingDate": "2027-02-01",
       "eventStartDate": "2027-04-17",
       "eventEndDate": "2027-04-17",
@@ -5881,6 +5995,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -5940,6 +6055,7 @@
       "location": "Sofia, Bulgaria",
       "region": "Europe",
       "categories": [
+        "Cloud Native & DevOps",
         "Microsoft Ecosystem"
       ],
       "organizer": {
@@ -6000,7 +6116,7 @@
     {
       "id": "kcd-cairo-2027",
       "name": "KCD Cairo 2027",
-      "cfpUrl": "https://sessionize.com/kcd-cairo-2027/",
+      "cfpUrl": "https://sessionize.com/kcd-cairo-2027",
       "cfpClosingDate": "2027-02-01",
       "eventStartDate": "2027-04-16",
       "eventEndDate": "2027-04-16",
@@ -6019,6 +6135,7 @@
         ]
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -6929,6 +7046,29 @@
       ]
     },
     {
+      "id": "pycon-senegambia-2027",
+      "name": "PyCon Senegambia 2027",
+      "cfpUrl": "https://sessionize.com/pycon-senegambia-2027",
+      "cfpClosingDate": "2027-02-14",
+      "eventStartDate": "2027-08-28",
+      "eventEndDate": "2027-08-29",
+      "eventUrl": "https://www.pyconsenegambia.org/en",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Programming Languages"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "cackalackycon-2027",
       "name": "cackalackycon|2027",
       "cfpUrl": "https://sessionize.com/cackalackycon2027",
@@ -7152,8 +7292,7 @@
       "location": "Mesa, AZ, USA",
       "region": "North America",
       "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
+        "Security"
       ],
       "organizer": {
         "name": "",
@@ -7465,6 +7604,31 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "kcd-beijing-vllm-2027",
+      "name": "KCD Beijing + vLLM 2027",
+      "cfpUrl": "https://sessionize.com/kcd-beijing-vllm-2027/",
+      "cfpClosingDate": "2027-02-21",
+      "eventStartDate": "2027-03-20",
+      "eventEndDate": "2027-03-20",
+      "eventUrl": "https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "CNCF Community",
+        "type": "community",
+        "parents": [
+          "CNCF",
+          "Linux Foundation"
+        ]
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -8331,6 +8495,29 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "the-3rd-organ-house-international-symposium-on-african-musics",
+      "name": "The 3rd Organ House International Symposium on African Musics",
+      "cfpUrl": "https://sessionize.com/The-3rd-Organ-House-International-Symposium",
+      "cfpClosingDate": "2027-03-10",
+      "eventStartDate": "2027-07-12",
+      "eventEndDate": "2027-07-16",
+      "eventUrl": "https://www.youtube.com/@TheOrganHouse_Series",
+      "location": "Mountain Top University/Zoom",
+      "region": "Middle East & Africa",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
       ]
     },
     {
