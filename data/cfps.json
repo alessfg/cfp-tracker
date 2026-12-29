@@ -1,75 +1,6 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "cfps": [
-    {
-      "id": "budapest-data-ai-forum-2027",
-      "name": "Budapest Data+AI Forum 2027",
-      "cfpUrl": "https://sessionize.com/budapestdai27",
-      "cfpClosingDate": "2026-12-28",
-      "eventStartDate": "2027-05-10",
-      "eventEndDate": "2027-05-12",
-      "eventUrl": "https://budapestdata.hu/en",
-      "location": "Budapest, Hungary",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "data-analytics-days-malaga-2027",
-      "name": "Data Analytics Days Malaga 2027",
-      "cfpUrl": "https://sessionize.com/DataAnalyticsDays/",
-      "cfpClosingDate": "2026-12-28",
-      "eventStartDate": "2027-02-05",
-      "eventEndDate": "2027-02-06",
-      "eventUrl": "",
-      "location": "Málaga, Spain",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "agentic-ai-engineering-summit-casablanca",
-      "name": "Agentic AI Engineering Summit - Casablanca",
-      "cfpUrl": "https://sessionize.com/ai-engineering-summit-2027",
-      "cfpClosingDate": "2026-12-29",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://aierasummit.com/",
-      "location": "Casablanca, Morocco",
-      "region": "Middle East & Africa",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
     {
       "id": "devfest-2026-physical-ai",
       "name": "DevFest 2026: Physical AI",
@@ -207,6 +138,29 @@
       },
       "sources": [
         "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "agentic-ai-engineering-summit-casablanca",
+      "name": "Agentic AI Engineering Summit - Casablanca",
+      "cfpUrl": "https://sessionize.com/ai-engineering-summit-2027",
+      "cfpClosingDate": "2026-12-31",
+      "eventStartDate": "2027-01-23",
+      "eventEndDate": "2027-01-23",
+      "eventUrl": "https://aierasummit.com/",
+      "location": "Casablanca, Morocco",
+      "region": "Middle East & Africa",
+      "categories": [
+        "AI & ML"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -3346,28 +3300,6 @@
       "sources": [
         "developers.events",
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "agentic-ai-santo-domingo",
-      "name": "Agentic AI Santo Domingo",
-      "cfpUrl": "https://sessionize.com/agentic-ai-santo-domingo/",
-      "cfpClosingDate": "2027-01-16",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-30",
-      "eventUrl": "",
-      "location": "Santo Domingo, Dominican Republic",
-      "region": "Latin America",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
@@ -7846,7 +7778,7 @@
       "cfpClosingDate": "2027-02-28",
       "eventStartDate": "2027-04-21",
       "eventEndDate": "2027-04-21",
-      "eventUrl": "",
+      "eventUrl": "https://www.d365ug.se/",
       "location": "Stockholm, Sweden",
       "region": "Europe",
       "categories": [
@@ -8505,10 +8437,10 @@
       "eventStartDate": "2027-07-12",
       "eventEndDate": "2027-07-16",
       "eventUrl": "https://www.youtube.com/@TheOrganHouse_Series",
-      "location": "Mountain Top University/Zoom",
+      "location": "",
       "region": "Middle East & Africa",
       "categories": [
-        "AI & ML"
+        "Other"
       ],
       "organizer": {
         "name": "",
@@ -8516,8 +8448,7 @@
         "parents": []
       },
       "sources": [
-        "callingallpapers",
-        "opentechcfps"
+        "callingallpapers"
       ]
     },
     {
@@ -8644,6 +8575,28 @@
       "eventUrl": "https://dynamicscon.com/regionals/",
       "location": "San Salvador, El Salvador",
       "region": "Latin America",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "global-azure-2027-2027-03-19",
+      "name": "Global Azure 2027",
+      "cfpUrl": "https://sessionize.com/global-azure-2027/",
+      "cfpClosingDate": "2027-03-19",
+      "eventStartDate": "2027-04-09",
+      "eventEndDate": "2027-04-10",
+      "eventUrl": "https://globalazure.es/",
+      "location": "Madrid, Spain",
+      "region": "Europe",
       "categories": [
         "Microsoft Ecosystem"
       ],
