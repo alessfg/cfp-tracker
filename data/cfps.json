@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "cfps": [
     {
       "id": "devfest-2026-physical-ai",
@@ -62,28 +62,6 @@
         "Meetups",
         "Cloud Native & DevOps",
         "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "webinaire-unidi-ia-comp-tences-et-emploi",
-      "name": "Webinaire UNIDI – IA, compétences et emploi",
-      "cfpUrl": "https://sessionize.com/unidi-webinaire-ia-emploi/",
-      "cfpClosingDate": "2026-12-30",
-      "eventStartDate": "2027-01-09",
-      "eventEndDate": "2027-01-09",
-      "eventUrl": "https://unidistage.com/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Other"
       ],
       "organizer": {
         "name": "",
@@ -1072,6 +1050,28 @@
       "sources": [
         "developers.events",
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "data-analytics-days-malaga-2027",
+      "name": "Data Analytics Days Malaga 2027",
+      "cfpUrl": "https://sessionize.com/DataAnalyticsDays/",
+      "cfpClosingDate": "2027-01-03",
+      "eventStartDate": "2027-02-05",
+      "eventEndDate": "2027-02-06",
+      "eventUrl": "",
+      "location": "Málaga, Spain",
+      "region": "Europe",
+      "categories": [
+        "Data & Databases"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -3446,6 +3446,29 @@
       ]
     },
     {
+      "id": "we-shield-cyber-2026",
+      "name": "We Shield Cyber 2026",
+      "cfpUrl": "https://sessionize.com/weshieldcyber2026/",
+      "cfpClosingDate": "2027-01-16",
+      "eventStartDate": "2027-01-22",
+      "eventEndDate": "2027-01-22",
+      "eventUrl": "https://wsc.kucc.ku.edu.np/",
+      "location": "Dhulikhel, Nepal",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Security"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "developers.events",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "2027-applied-machine-learning-conference",
       "name": "2027 Applied Machine Learning Conference",
       "cfpUrl": "https://appliedml.us/2027/cfp",
@@ -3704,28 +3727,6 @@
       "sources": [
         "developers.events",
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "we-shield-cyber-2026",
-      "name": "We Shield Cyber 2026",
-      "cfpUrl": "https://sessionize.com/weshieldcyber2026/",
-      "cfpClosingDate": "2027-01-17",
-      "eventStartDate": "2027-01-22",
-      "eventEndDate": "2027-01-22",
-      "eventUrl": "https://wsc.kucc.ku.edu.np/",
-      "location": "Dhulikhel, Nepal",
-      "region": "Asia-Pacific",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
@@ -7774,7 +7775,7 @@
     {
       "id": "dynamics-user-group-sweden-21-april-2027",
       "name": "Dynamics User Group Sweden - 21 April 2027",
-      "cfpUrl": "https://sessionize.com/dynamics-user-group-sweden-21-april27/",
+      "cfpUrl": "https://sessionize.com/dynamics-user-group-sweden-21-april27",
       "cfpClosingDate": "2027-02-28",
       "eventStartDate": "2027-04-21",
       "eventEndDate": "2027-04-21",
@@ -7791,6 +7792,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -8471,6 +8473,31 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "kcd-toronto-2027",
+      "name": "KCD Toronto 2027",
+      "cfpUrl": "https://sessionize.com/kcd-toronto-2027/",
+      "cfpClosingDate": "2027-03-13",
+      "eventStartDate": "2027-06-11",
+      "eventEndDate": "2027-06-11",
+      "eventUrl": "",
+      "location": "Toronto, Canada",
+      "region": "North America",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "CNCF Community",
+        "type": "community",
+        "parents": [
+          "CNCF",
+          "Linux Foundation"
+        ]
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
