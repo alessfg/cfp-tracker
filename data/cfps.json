@@ -1,77 +1,6 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "cfps": [
-    {
-      "id": "devfest-2026-physical-ai",
-      "name": "DevFest 2026: Physical AI",
-      "cfpUrl": "https://app.advocu.com/events/69f8c1fdb1612f04884dd4d5",
-      "cfpClosingDate": "2026-12-30",
-      "eventStartDate": "2026-12-30",
-      "eventEndDate": "2026-12-30",
-      "eventUrl": "https://gdg.community.dev/events/details/google-gdg-rehovot-presents-devfest-2026-physical-ai/",
-      "location": "Beer-Sheva, Israel",
-      "region": "Middle East & Africa",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "Google Developer Groups",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "global-power-platform-agent-bootcamp-ndac-online-2027",
-      "name": "Global Power Platform & Agent Bootcamp NDAC Online 2027",
-      "cfpUrl": "https://sessionize.com/global-power-platform-ndac/",
-      "cfpClosingDate": "2026-12-30",
-      "eventStartDate": "2027-02-20",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://ndac.community/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "opensearch-milan-rome-usergroup-meetup-2026",
-      "name": "OPENSEARCH MILAN & ROME USERGROUP MEETUP - 2026",
-      "cfpUrl": "https://sessionize.com/opensearch-milan-rome-usergroup-meetup/",
-      "cfpClosingDate": "2026-12-30",
-      "eventStartDate": "2026-12-31",
-      "eventEndDate": "2026-12-31",
-      "eventUrl": "https://www.meetup.com/pro/opensearchproject/",
-      "location": "Rome, Italy",
-      "region": "Europe",
-      "categories": [
-        "Meetups",
-        "Cloud Native & DevOps",
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
     {
       "id": "2027-rainbow-ventures-summit",
       "name": "2027 Rainbow Ventures Summit",
@@ -116,29 +45,6 @@
       },
       "sources": [
         "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "agentic-ai-engineering-summit-casablanca",
-      "name": "Agentic AI Engineering Summit - Casablanca",
-      "cfpUrl": "https://sessionize.com/ai-engineering-summit-2027",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://aierasummit.com/",
-      "location": "Casablanca, Morocco",
-      "region": "Middle East & Africa",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -470,28 +376,6 @@
       ]
     },
     {
-      "id": "house-of-fabric",
-      "name": "House Of Fabric",
-      "cfpUrl": "https://sessionize.com/house-of-fabric/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2026-12-31",
-      "eventEndDate": "2026-12-31",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "m365-community-day-st-louis-2027",
       "name": "M365 Community Day St. Louis 2027",
       "cfpUrl": "https://sessionize.com/m365-community-day-st-louis-2027/",
@@ -644,29 +528,6 @@
       "categories": [
         "Data & Databases",
         "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "powershell-usergroup-innsalzach",
-      "name": "PowerShell UserGroup InnSalzach",
-      "cfpUrl": "https://sessionize.com/powershell-usergroup-innsalzach/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-14",
-      "eventEndDate": "2027-01-14",
-      "eventUrl": "https://www.meetup.com/de-DE/PowerShell-UserGroup-Inn-Salzach/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups",
-        "Cloud Native & DevOps"
       ],
       "organizer": {
         "name": "",
@@ -836,9 +697,7 @@
         "parents": []
       },
       "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
+        "developers.events"
       ]
     },
     {
@@ -8034,6 +7893,28 @@
       ]
     },
     {
+      "id": "rocky-mountain-linux-fest-2027",
+      "name": "Rocky Mountain Linux Fest 2027",
+      "cfpUrl": "https://sessionize.com/rmlf-2027/",
+      "cfpClosingDate": "2027-02-28",
+      "eventStartDate": "2027-08-07",
+      "eventEndDate": "2027-08-07",
+      "eventUrl": "https://www.rockymountainlinuxfest.org/",
+      "location": "Denver, CO, USA",
+      "region": "North America",
+      "categories": [
+        "Open Source & Linux"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "sunny-tech-2027",
       "name": "Sunny Tech 2027",
       "cfpUrl": "https://conference-hall.io/sunny-tech-2027",
@@ -9588,6 +9469,28 @@
       ]
     },
     {
+      "id": "dynamicscon-regional-south-usa",
+      "name": "DynamicsCon Regional: South USA",
+      "cfpUrl": "https://sessionize.com/dynamicscon-regional-south-usa-2027/",
+      "cfpClosingDate": "2027-05-14",
+      "eventStartDate": "2027-08-04",
+      "eventEndDate": "2027-08-04",
+      "eventUrl": "https://dynamicscon.com/regionals/",
+      "location": "Atlanta, GA, USA",
+      "region": "North America",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "unhacked-360-germany-futuresec-summit",
       "name": "Unhacked 360 Germany: FutureSec Summit",
       "cfpUrl": "https://l1nq.com/odz0e32",
@@ -9816,6 +9719,28 @@
       },
       "sources": [
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "dynamicscon-regional-east-canada",
+      "name": "DynamicsCon Regional: East Canada",
+      "cfpUrl": "https://sessionize.com/dynamicscon-regional-east-canada-2027/",
+      "cfpClosingDate": "2027-07-02",
+      "eventStartDate": "2027-09-22",
+      "eventEndDate": "2027-09-22",
+      "eventUrl": "https://dynamicscon.com/regionals/",
+      "location": "Toronto, Canada",
+      "region": "North America",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
