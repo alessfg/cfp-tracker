@@ -1,728 +1,6 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "cfps": [
-    {
-      "id": "2027-rainbow-ventures-summit",
-      "name": "2027 Rainbow Ventures Summit",
-      "cfpUrl": "https://sessionize.com/2027-rainbow-ventures-summit",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-19",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://www.rainbowventuressummit.com/",
-      "location": "Birmingham, Alabama, United States",
-      "region": "North America",
-      "categories": [
-        "Other"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "acm-ieee-wie-twin-cities-enterprise-systems-platforms-in-the-ai-era",
-      "name": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era",
-      "cfpUrl": "https://sessionize.com/acm-ieee-wie-twin-cities/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2026-12-31",
-      "eventEndDate": "2026-12-31",
-      "eventUrl": "https://twincities-techhub.lovable.app/about",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "AI & ML",
-        "Agile & Leadership"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "ai-fokus-2027",
-      "name": "AI fokus 2027",
-      "cfpUrl": "https://sessionize.com/ai-fokus-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-05-17",
-      "eventEndDate": "2027-05-18",
-      "eventUrl": "https://www.ai-fokus.se/",
-      "location": "Stockholm, Sweden",
-      "region": "Europe",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "bsides-prague-czechia-2027",
-      "name": "BSides Prague Czechia 2027",
-      "cfpUrl": "https://cfp.bsidesprg.cz/2027/submit/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-07",
-      "eventEndDate": "2027-04-08",
-      "eventUrl": "https://bsidesprg.cz/",
-      "location": "Prague, Czechia",
-      "region": "Europe",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers"
-      ]
-    },
-    {
-      "id": "bsides-rocket-city-2027",
-      "name": "BSides Rocket City 2027",
-      "cfpUrl": "https://sessionize.com/bsides-rocket-city2007/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-03-20",
-      "eventEndDate": "2027-03-20",
-      "eventUrl": "https://bsidesrocketcity.org/",
-      "location": "Huntsville, AL, USA",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "bsides-tampa-2027",
-      "name": "BSides Tampa 2027",
-      "cfpUrl": "https://sessionize.com/bsides-tampa-2027",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-16",
-      "eventEndDate": "2027-04-17",
-      "eventUrl": "https://bsidestampa.net/",
-      "location": "Tampa, Florida, United States",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "bsidesok-2027",
-      "name": "BSidesOK 2027",
-      "cfpUrl": "https://sessionize.com/bsidesok-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-05",
-      "eventEndDate": "2027-04-09",
-      "eventUrl": "https://sessionize.com/bsidesok-2027/",
-      "location": "Glenpool, OK, USA",
-      "region": "North America",
-      "categories": [
-        "Security"
-      ],
-      "organizer": {
-        "name": "Security BSides",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "cityai-by-cityjs-conference",
-      "name": "CityAI by CityJS Conference",
-      "cfpUrl": "https://sessionize.com/cityai2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-21",
-      "eventEndDate": "2027-04-23",
-      "eventUrl": "https://london.cityaiconf.org/",
-      "location": "London, UK",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Data & Databases",
-        "Programming Languages",
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers"
-      ]
-    },
-    {
-      "id": "costa-rica-global-power-platform-agent-bootcamp-2027",
-      "name": "Costa Rica - Global Power Platform & Agent Bootcamp 2027",
-      "cfpUrl": "https://sessionize.com/costa-rica-global-power-platform-bootc2783",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-19",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://www.eventbrite.com/e/costa-rica-global-power-platform-agent-bootcamp-2027-tickets-2002646534695",
-      "location": "San José, Costa Rica",
-      "region": "Latin America",
-      "categories": [
-        "AI & ML",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "data-saturday-2027",
-      "name": "Data Saturday 2027",
-      "cfpUrl": "https://sessionize.com/data-saturday-croatia-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-06-12",
-      "eventEndDate": "2027-06-12",
-      "eventUrl": "https://datasaturdays.com/Event/20260613-datasaturday0075",
-      "location": "Zagreb, Croatia",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Data Saturdays",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "devops-columbus-2026",
-      "name": "DevOps Columbus 2026",
-      "cfpUrl": "https://sessionize.com/devops-columbus/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-01",
-      "eventEndDate": "2027-01-01",
-      "eventUrl": "https://www.meetup.com/devops-columbus/",
-      "location": "Columbus, OH, USA",
-      "region": "North America",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "devopsdays-zurich-2027",
-      "name": "DevOpsDays Zurich 2027",
-      "cfpUrl": "https://sessionize.com/devopsdays-zurich-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-14",
-      "eventEndDate": "2027-04-15",
-      "eventUrl": "https://devopsdays.org/events/2027-zurich/",
-      "location": "Winterthur, Switzerland",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "DevOpsDays",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "devopsdays",
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "dynamicscon-regional-west-canada-2027",
-      "name": "DynamicsCon Regional: West Canada 2027",
-      "cfpUrl": "https://sessionize.com/dynamicscon-regional-west-canada-2027",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-03-11",
-      "eventEndDate": "2027-03-11",
-      "eventUrl": "https://dynamicscon.com/regionals",
-      "location": "Vancouver, Canada",
-      "region": "North America",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "fokus-demokratie-in-europa",
-      "name": "FOKUS: Demokratie in Europa 🇪🇺",
-      "cfpUrl": "https://sessionize.com/fokus-demokratie-in-europa-copy/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-27",
-      "eventEndDate": "2027-02-27",
-      "eventUrl": "https://europa-union-duesseldorf-neuss.de/",
-      "location": "Düsseldorf, Germany",
-      "region": "Europe",
-      "categories": [
-        "Other"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "global-power-platform-bootcamp-germany",
-      "name": "Global Power Platform Bootcamp Germany",
-      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-germany-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-20",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "https://www.powerplatformbootcamp.com/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "granite-state-m365-users-group",
-      "name": "Granite State M365 Users Group",
-      "cfpUrl": "https://sessionize.com/granite-state-m365-users-group/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-07",
-      "eventEndDate": "2027-01-07",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "m365-community-day-st-louis-2027",
-      "name": "M365 Community Day St. Louis 2027",
-      "cfpUrl": "https://sessionize.com/m365-community-day-st-louis-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-26",
-      "eventEndDate": "2027-02-26",
-      "eventUrl": "https://sessionize.com/m365-community-day-st-louis-2027/",
-      "location": "St. Louis, MO, USA",
-      "region": "North America",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "Microsoft Community",
-        "type": "community",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "m365-con",
-      "name": "M365 Con",
-      "cfpUrl": "https://m365con.net/talks/submit-suggestion",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-11",
-      "eventEndDate": "2027-01-21",
-      "eventUrl": "https://m365con.net/",
-      "location": "",
-      "region": "Unknown",
-      "categories": [
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers"
-      ]
-    },
-    {
-      "id": "merge-2027",
-      "name": "Merge 2027",
-      "cfpUrl": "https://sessionize.com/merge-2027",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-05-10",
-      "eventEndDate": "2027-05-10",
-      "eventUrl": "https://merge.softwaregr.org/",
-      "location": "Grand Rapids, Michigan, United States",
-      "region": "North America",
-      "categories": [
-        "Other"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "microsoft-ignite-localhost-bangkok",
-      "name": "Microsoft Ignite //localhost:Bangkok",
-      "cfpUrl": "https://sessionize.com/microsoft-ignite-localhost-bangkok-2026",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-23",
-      "eventEndDate": "2027-01-23",
-      "eventUrl": "https://globalai.community/e/pbze8brc",
-      "location": "Bangkok, Thailand",
-      "region": "Asia-Pacific",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "northern-azure-user-group-2026",
-      "name": "Northern Azure User Group 2026",
-      "cfpUrl": "https://sessionize.com/northern-azure-user-group-2026/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-12",
-      "eventEndDate": "2027-01-12",
-      "eventUrl": "https://www.meetup.com/northern-azure-user-group/",
-      "location": "Manchester, United Kingdom",
-      "region": "Europe",
-      "categories": [
-        "Meetups",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "ntd-2027",
-      "name": "NTD 2027",
-      "cfpUrl": "https://sessionize.com/ntd-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-06-02",
-      "eventEndDate": "2027-06-03",
-      "eventUrl": "https://sessionize.com/ntd-2027/",
-      "location": "Tallinn, Estonia",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "power-bi-fabric-barcelona-january-2027",
-      "name": "Power BI & Fabric Barcelona January 2027",
-      "cfpUrl": "https://sessionize.com/power-bi-fabric-barcelona-jan-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-20",
-      "eventEndDate": "2027-01-20",
-      "eventUrl": "https://www.meetup.com/es-ES/power-bi-barcelona/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases",
-        "Microsoft Ecosystem"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "pura-vida-data-summit-2027",
-      "name": "Pura Vida Data Summit 2027",
-      "cfpUrl": "https://sessionize.com/pura-vida-data-summit-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-02-19",
-      "eventEndDate": "2027-02-20",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "securitynativeeurope",
-      "name": "SecurityNativeEurope",
-      "cfpUrl": "https://sessionize.com/securitynativeeurope/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-28",
-      "eventEndDate": "2027-01-28",
-      "eventUrl": "https://community.cncf.io/security-native-europe/",
-      "location": "Zürich, Switzerland",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps",
-        "Security"
-      ],
-      "organizer": {
-        "name": "CNCF Community",
-        "type": "community",
-        "parents": [
-          "CNCF",
-          "Linux Foundation"
-        ]
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "social-developers-conference-2027",
-      "name": "Social Developers Conference 2027",
-      "cfpUrl": "https://sessionize.com/social-developers-conference-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-03-20",
-      "eventEndDate": "2027-03-20",
-      "eventUrl": "https://socialdevelopersclub.de/",
-      "location": "Hamburg, Germany",
-      "region": "Europe",
-      "categories": [
-        "AI & ML"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "sqlday-2027",
-      "name": "SQLDay 2027",
-      "cfpUrl": "https://sqlday.pl/en/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-05-10",
-      "eventEndDate": "2027-05-12",
-      "eventUrl": "https://sqlday.pl/en/",
-      "location": "Wrocław, Poland",
-      "region": "Europe",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events",
-        "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "web-days-convention",
-      "name": "Web Days Convention",
-      "cfpUrl": "https://conference-hall.io/web-days-convention",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-05-13",
-      "eventEndDate": "2027-05-13",
-      "eventUrl": "https://webdays.events/",
-      "location": "Aix-En-Provence, France",
-      "region": "Europe",
-      "categories": [
-        "Web & Mobile"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "conference-hall"
-      ]
-    },
-    {
-      "id": "women-in-power-series",
-      "name": "Women In Power Series",
-      "cfpUrl": "https://sessionize.com/women-in-power-series/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-01-02",
-      "eventEndDate": "2027-01-02",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Meetups"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "women-in-tech-conference-2027",
-      "name": "Women in Tech Conference 2027",
-      "cfpUrl": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-04-22",
-      "eventEndDate": "2027-04-22",
-      "eventUrl": "https://womenintechmalaga.com/",
-      "location": "Málaga, Spain",
-      "region": "Europe",
-      "categories": [
-        "Agile & Leadership"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "developers.events"
-      ]
-    },
-    {
-      "id": "workplace-ninjas-germany-2027",
-      "name": "Workplace Ninjas Germany 2027",
-      "cfpUrl": "https://sessionize.com/wpngermany/",
-      "cfpClosingDate": "2026-12-31",
-      "eventStartDate": "2027-03-01",
-      "eventEndDate": "2027-03-02",
-      "eventUrl": "https://www.wpninjas-germany.com/",
-      "location": "Munich, Germany",
-      "region": "Europe",
-      "categories": [
-        "AI & ML",
-        "Security"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
     {
       "id": "atlseccon-2027",
       "name": "AtlSecCon 2027",
@@ -815,6 +93,28 @@
       "sources": [
         "developers.events",
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "inspiring-women-in-tech",
+      "name": "Inspiring Women in Tech",
+      "cfpUrl": "https://sessionize.com/Inspiring_Women_in_Tech/",
+      "cfpClosingDate": "2027-01-02",
+      "eventStartDate": "2027-03-01",
+      "eventEndDate": "2027-03-08",
+      "eventUrl": "",
+      "location": "Virtual",
+      "region": "Virtual",
+      "categories": [
+        "Agile & Leadership"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -1384,6 +684,29 @@
       ]
     },
     {
+      "id": "ignite-localhost-sofia",
+      "name": "Ignite //localhost - Sofia",
+      "cfpUrl": "https://sessionize.com/ignite-localhost-sofia/",
+      "cfpClosingDate": "2027-01-07",
+      "eventStartDate": "2027-01-16",
+      "eventEndDate": "2027-01-16",
+      "eventUrl": "https://globalai.community/e/ignite-localhost-sofia",
+      "location": "Sofia, Bulgaria",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "teamscommunityday-2027",
       "name": "TeamsCommunityDay 2027",
       "cfpUrl": "https://sessionize.com/teamscommunityday-2027",
@@ -1881,7 +1204,7 @@
     {
       "id": "dwx-2027",
       "name": "DWX 2027",
-      "cfpUrl": "https://sessionize.com/dwx-2027/",
+      "cfpUrl": "https://sessionize.com/dwx-2027",
       "cfpClosingDate": "2027-01-10",
       "eventStartDate": "2027-06-28",
       "eventEndDate": "2027-07-01",
@@ -1889,7 +1212,7 @@
       "location": "Mannheim, Germany",
       "region": "Europe",
       "categories": [
-        "AI & ML",
+        "Data & Databases",
         "Programming Languages"
       ],
       "organizer": {
@@ -1898,6 +1221,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -2908,28 +2232,6 @@
       ]
     },
     {
-      "id": "inspiring-women-in-tech",
-      "name": "Inspiring Women in Tech",
-      "cfpUrl": "https://sessionize.com/Inspiring_Women_in_Tech/",
-      "cfpClosingDate": "2027-01-15",
-      "eventStartDate": "2027-03-01",
-      "eventEndDate": "2027-03-08",
-      "eventUrl": "",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Agile & Leadership"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "juliacon-2027",
       "name": "JuliaCon 2027",
       "cfpUrl": "https://pretalx.com/juliacon-2027/cfp",
@@ -3394,6 +2696,7 @@
       },
       "sources": [
         "developers.events",
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -5276,6 +4579,29 @@
       ]
     },
     {
+      "id": "ddd-south-west-2027",
+      "name": "DDD South West 2027",
+      "cfpUrl": "https://sessionize.com/ddd-south-west-2027",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-04-24",
+      "eventEndDate": "2027-04-24",
+      "eventUrl": "https://dddsouthwest.com/",
+      "location": "Bristol, United Kingdom",
+      "region": "Europe",
+      "categories": [
+        "Software Engineering"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "devopsdays-nashville-2027",
       "name": "DevOpsDays Nashville 2027",
       "cfpUrl": "https://sessionize.com/devopsdays-nashville-2027/",
@@ -5417,6 +4743,28 @@
       ]
     },
     {
+      "id": "global-power-platform-bootcamp-2027-singapore",
+      "name": "Global Power Platform Bootcamp 2027 Singapore",
+      "cfpUrl": "https://sessionize.com/global-power-platform-bootcamp-2027-singapore/",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-02-19",
+      "eventEndDate": "2027-02-19",
+      "eventUrl": "https://www.powerplatformbootcamp.com/",
+      "location": "Microsoft Singapore, Singapore",
+      "region": "Asia-Pacific",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "Microsoft Community",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "gottdigital-ai-inspiration-day-2027",
       "name": "GOTTDIGITAL AI Inspiration Day 2027",
       "cfpUrl": "https://sessionize.com/gottdigital-ai-inspiration-day-2027/",
@@ -5511,6 +4859,28 @@
       "sources": [
         "manual",
         "developers.events"
+      ]
+    },
+    {
+      "id": "north-america-mct-summit-2027",
+      "name": "North America MCT Summit 2027",
+      "cfpUrl": "https://sessionize.com/north-america-mct-summit-2027/",
+      "cfpClosingDate": "2027-01-31",
+      "eventStartDate": "2027-03-10",
+      "eventEndDate": "2027-03-12",
+      "eventUrl": "https://namctsummit.com/",
+      "location": "Redmond, WA, USA",
+      "region": "North America",
+      "categories": [
+        "Microsoft Ecosystem"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
       ]
     },
     {
@@ -6933,6 +6303,28 @@
       ]
     },
     {
+      "id": "czechdreamin-2027",
+      "name": "CzechDreamin 2027",
+      "cfpUrl": "https://sessionize.com/czechdreamin-2027/",
+      "cfpClosingDate": "2027-02-15",
+      "eventStartDate": "2027-05-28",
+      "eventEndDate": "2027-05-28",
+      "eventUrl": "https://czechdreamin.com/",
+      "location": "Prague, Czechia",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "devopsdays-baltimore-2027",
       "name": "DevOpsDays Baltimore 2027",
       "cfpUrl": "https://talks.devopsdays.org/devopsdays-baltimore-2027/cfp",
@@ -7895,12 +7287,12 @@
     {
       "id": "rocky-mountain-linux-fest-2027",
       "name": "Rocky Mountain Linux Fest 2027",
-      "cfpUrl": "https://sessionize.com/rmlf-2027/",
+      "cfpUrl": "https://sessionize.com/rmlf-2027",
       "cfpClosingDate": "2027-02-28",
       "eventStartDate": "2027-08-07",
       "eventEndDate": "2027-08-07",
       "eventUrl": "https://www.rockymountainlinuxfest.org/",
-      "location": "Denver, CO, USA",
+      "location": "Denver, Colorado, United States",
       "region": "North America",
       "categories": [
         "Open Source & Linux"
@@ -7911,6 +7303,7 @@
         "parents": []
       },
       "sources": [
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -8054,7 +7447,9 @@
         "parents": []
       },
       "sources": [
-        "developers.events"
+        "developers.events",
+        "callingallpapers",
+        "opentechcfps"
       ]
     },
     {
@@ -8608,6 +8003,28 @@
       ]
     },
     {
+      "id": "directions-community-kenyan-bc-day-2027",
+      "name": "Directions Community Kenyan BC Day 2027",
+      "cfpUrl": "https://sessionize.com/directions-community-kenyan-bc-day-2027/",
+      "cfpClosingDate": "2027-03-21",
+      "eventStartDate": "2027-05-12",
+      "eventEndDate": "2027-05-12",
+      "eventUrl": "",
+      "location": "Nairobi, Kenya",
+      "region": "Middle East & Africa",
+      "categories": [
+        "Other"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "atlanta-cloud-ai-conference-2027",
       "name": "Atlanta Cloud + AI Conference 2027",
       "cfpUrl": "https://sessionize.com/atlanta-cloudai-conference-2027",
@@ -8795,6 +8212,29 @@
       ]
     },
     {
+      "id": "cloud-native-z-rich-2027",
+      "name": "Cloud Native Zürich 2027",
+      "cfpUrl": "https://sessionize.com/cloud-native-zurich-2027",
+      "cfpClosingDate": "2027-03-31",
+      "eventStartDate": "2027-06-10",
+      "eventEndDate": "2027-06-10",
+      "eventUrl": "https://www.cloudnativezurich.ch/",
+      "location": "Zürich, Switzerland",
+      "region": "Europe",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
       "id": "connect-2027",
       "name": "Connect+ 2027",
       "cfpUrl": "https://sessionize.com/connect-2027/",
@@ -8935,6 +8375,29 @@
       "sources": [
         "developers.events",
         "callingallpapers",
+        "opentechcfps"
+      ]
+    },
+    {
+      "id": "workplace-ninja-summit-2027",
+      "name": "Workplace Ninja Summit 2027",
+      "cfpUrl": "https://sessionize.com/workplace-ninja-summit-2027/",
+      "cfpClosingDate": "2027-04-04",
+      "eventStartDate": "2027-09-20",
+      "eventEndDate": "2027-09-23",
+      "eventUrl": "https://summit.wpninjas.global/",
+      "location": "Baden, Switzerland",
+      "region": "Europe",
+      "categories": [
+        "AI & ML",
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "",
+        "type": "independent",
+        "parents": []
+      },
+      "sources": [
         "opentechcfps"
       ]
     },
@@ -9177,7 +8640,10 @@
       "location": "London, UK",
       "region": "Europe",
       "categories": [
-        "AI & ML"
+        "AI & ML",
+        "Data & Databases",
+        "Security",
+        "Software Engineering"
       ],
       "organizer": {
         "name": "",
@@ -9186,6 +8652,7 @@
       },
       "sources": [
         "developers.events",
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -9257,6 +8724,7 @@
       },
       "sources": [
         "developers.events",
+        "callingallpapers",
         "opentechcfps"
       ]
     },
@@ -9465,7 +8933,8 @@
         "parents": []
       },
       "sources": [
-        "developers.events"
+        "developers.events",
+        "conference-hall"
       ]
     },
     {
@@ -9560,28 +9029,6 @@
       ]
     },
     {
-      "id": "aws-cloud-women-manchester",
-      "name": "AWS Cloud Women Manchester",
-      "cfpUrl": "https://sessionize.com/aws-cloud-women-manchester/",
-      "cfpClosingDate": "2027-05-26",
-      "eventStartDate": "2027-01-01",
-      "eventEndDate": "2027-01-01",
-      "eventUrl": "https://meetup.com/aws-cloud-women-manchester/",
-      "location": "Manchester, United Kingdom",
-      "region": "Europe",
-      "categories": [
-        "Cloud Native & DevOps"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
-        "opentechcfps"
-      ]
-    },
-    {
       "id": "conf42-feature-flags-2027",
       "name": "Conf42 Feature Flags 2027",
       "cfpUrl": "https://cfp.ninja/e/conf42-featureflags-2027",
@@ -9601,6 +9048,29 @@
       },
       "sources": [
         "developers.events"
+      ]
+    },
+    {
+      "id": "devopsdays-santiago-2027",
+      "name": "DevOpsDays Santiago 2027",
+      "cfpUrl": "https://sessionize.com/devopsdays-santiago-2027",
+      "cfpClosingDate": "2027-05-31",
+      "eventStartDate": "2027-09-03",
+      "eventEndDate": "2027-09-03",
+      "eventUrl": "https://santiago.devopsdayschile.cl/",
+      "location": "Santiago, Chile",
+      "region": "Latin America",
+      "categories": [
+        "Cloud Native & DevOps"
+      ],
+      "organizer": {
+        "name": "DevOpsDays",
+        "type": "community",
+        "parents": []
+      },
+      "sources": [
+        "callingallpapers",
+        "opentechcfps"
       ]
     },
     {
@@ -9940,28 +9410,6 @@
       },
       "sources": [
         "callingallpapers",
-        "opentechcfps"
-      ]
-    },
-    {
-      "id": "israel-dbas-club",
-      "name": "Israel DBAs Club",
-      "cfpUrl": "https://sessionize.com/israel-dbas-club/",
-      "cfpClosingDate": "2027-10-01",
-      "eventStartDate": "2027-01-01",
-      "eventEndDate": "2027-01-01",
-      "eventUrl": "https://www.meetup.com/israel-dbas-club/",
-      "location": "Virtual",
-      "region": "Virtual",
-      "categories": [
-        "Data & Databases"
-      ],
-      "organizer": {
-        "name": "",
-        "type": "independent",
-        "parents": []
-      },
-      "sources": [
         "opentechcfps"
       ]
     },
